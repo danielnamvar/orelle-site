@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex,nofollow">
-<title>Investment Criteria | BuildPark Capital</title>
+<title>Strategy | BuildPark Capital</title>
 <meta name="description" content="BuildPark Capital acquires commercial properties and real estate credit on an all-cash basis, offering expedited decisions, flexible terms and certainty of execution.">
-<link rel="canonical" href="https://buildpark.com/investment-criteria/notes">
+<link rel="canonical" href="https://buildpark.com/strategy/co-gp">
 <meta name="theme-color" content="#0F1F33">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BuildPark Capital">
@@ -197,6 +197,7 @@ html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 .banner h1{color:#fff;font-size:clamp(2rem,3.8vw,3.25rem);text-transform:uppercase;letter-spacing:.05em}
 .page.on .banner h1{animation:up .7s var(--ease) both}
 .intro{padding:clamp(56px,7vw,88px) 0 0}
+.intro .intro-2{margin-top:1em}
 .intro p{font-size:clamp(1.1875rem,1.7vw,1.4375rem);line-height:1.55;color:var(--ink);max-width:38em;margin:0}
 .body-sec{padding:clamp(48px,6vw,80px) 0 clamp(72px,9vw,112px)}
 
@@ -206,7 +207,7 @@ html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 .bh{font-family:'Frank Ruhl Libre',Georgia,serif;font-weight:400;font-size:.8125rem;line-height:1;color:#fff;letter-spacing:.02em;white-space:nowrap;user-select:none}
 .menu-btn .bh{margin-left:16px}
 .bh-desk{flex:0 0 auto}
-.next-dark{background:var(--ink-2);padding-top:0}.next-dark a{border-color:rgba(255,255,255,.6);color:#fff}.next-dark a:hover{background:#fff;color:var(--ink)}
+.next-dark{background:var(--ink-2)}.next-dark a.arrow-link{color:var(--steel)}
 .btn-outline{background:transparent;border-color:var(--ink);color:var(--ink)}.btn-outline:hover{background:var(--ink);color:#fff}
 .sec-lead{font-size:1.1875rem;line-height:1.55;color:var(--ink);max-width:38em;margin-bottom:34px}
 #acquisitions,#co-gp{scroll-margin-top:calc(var(--navh) + 8px)}
@@ -277,9 +278,7 @@ nav.links .sub a:hover{color:var(--steel)}
 
 /* next page */
 .next{padding:0 0 clamp(72px,9vw,112px)}
-.next a{display:inline-flex;align-items:center;gap:14px;min-height:48px;padding:12px 22px 12px 24px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font:600 .8125rem/1 var(--label);letter-spacing:.12em;text-transform:uppercase;transition:background .2s,color .2s}
-.next a svg{width:26px;height:10px}
-.next a:hover{background:var(--ink);color:#fff}
+.next a.arrow-link{font-size:.8125rem}
 
 /* ---------- Footer ---------- */
 footer.site{background:var(--ink);color:rgba(255,255,255,.7);padding:56px 0 34px;font-size:.9375rem}
@@ -319,8 +318,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
   <div class="bar">
     <a class="brand" href="/buildpark/" aria-label="BuildPark Capital, home"><span class="logo"></span></a>
     <nav class="links" aria-label="Main">
-      <a href="/buildpark/strategy">Strategy</a>
-      <div class="dd"><a href="/buildpark/investment-criteria" aria-haspopup="true">Investment Criteria</a><div class="sub"><a href="/buildpark/investment-criteria/property">Property</a><a href="/buildpark/investment-criteria/notes">Notes &amp; Credit</a><a href="/buildpark/investment-criteria/co-gp">Co-GP Investments</a></div></div>
+      <div class="dd"><a href="/buildpark/strategy" aria-haspopup="true">Strategy</a><div class="sub"><a href="/buildpark/strategy/property">Property</a><a href="/buildpark/strategy/notes">Notes &amp; Credit</a><a href="/buildpark/strategy/co-gp">Co-GP Investments</a></div></div>
       <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
       <a class="nav-cta" href="/buildpark/submit">Submit an Opportunity</a>
@@ -333,8 +331,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
     <nav aria-label="Mobile">
       <a href="/buildpark/">Home</a>
       <a href="/buildpark/strategy">Strategy</a>
-      <a href="/buildpark/investment-criteria">Investment Criteria</a>
-      <div class="m-sub"><a href="/buildpark/investment-criteria/property">Property</a><a href="/buildpark/investment-criteria/notes">Notes &amp; Credit</a><a href="/buildpark/investment-criteria/co-gp">Co-GP Investments</a></div>
+      <div class="m-sub"><a href="/buildpark/strategy/property">Property</a><a href="/buildpark/strategy/notes">Notes &amp; Credit</a><a href="/buildpark/strategy/co-gp">Co-GP Investments</a></div>
       <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
     </nav>
@@ -343,10 +340,19 @@ html.rv-on .rv.in{opacity:1;transform:none}
 </header>
 
 <main id="main">
-<!-- ================= CRITERIA ================= -->
-<div class="page on" id="p-criteria" data-route="/investment-criteria" data-title="Investment Criteria | BuildPark Capital">
-  <section class="banner"><div class="media"><div class="ph" style="background-image:url(/buildpark/assets/criteria.jpg)"></div></div><div class="wrap"><h1>Investment Criteria</h1></div></section>
-  <section class="intro"><div class="wrap"><p>BuildPark invests through direct acquisitions of commercial property and real estate credit, and as a co-general partner alongside experienced sponsors. The firm reviews marketed and off-market opportunities, including transactions that call for expedited closing or nonstandard structuring.</p></div></section>
+<!-- ================= STRATEGY ================= -->
+<div class="page on" id="p-strategy" data-route="/strategy" data-title="Strategy | BuildPark Capital">
+  <section class="banner"><div class="media"><div class="ph" style="background-image:url(/buildpark/assets/strategy.jpg)"></div></div><div class="wrap"><h1>Strategy</h1></div></section>
+
+  <section class="metrics" id="metrics" aria-label="Transaction capabilities">
+    <div class="wrap">
+      <div class="metric"><div class="n">Up to $100M</div><div class="l">Per transaction</div></div>
+      <div class="metric"><div class="n">10 Days</div><div class="l">Expedited closing capability</div></div>
+      <div class="metric"><div class="n">24 Hours</div><div class="l">Initial response</div></div>
+      <div class="metric"><div class="n">All Cash</div><div class="l">No financing contingencies</div></div>
+    </div>
+  </section>
+  <section class="intro"><div class="wrap"><p>BuildPark invests where conventional capital is limited by an asset's performance, the complexity of the transaction or the seller's timing. Each investment is underwritten on its fundamentals: acquisition basis, market conditions, physical condition and a defined plan to improve performance.</p><p class="intro-2">The firm sets each holding period by the business plan and market conditions, not by a fixed fund life.</p></div></section>
   <section class="cards-sec"><div class="wrap">
     <div class="cards">
       <button type="button" class="card" data-card="property" aria-haspopup="dialog">
@@ -354,19 +360,19 @@ html.rv-on .rv.in{opacity:1;transform:none}
         <ul class="c-list"><li class="c-row"><b>Asset Types</b>Office, retail, industrial, multifamily, mixed-use and more</li><li class="c-row"><b>Transaction Size</b>Up to $100 million</li><li class="c-row"><b>Markets</b>AZ, CA, CO, NV, OR, TX, UT and WA</li></ul>
         <span class="c-more">View Criteria</span>
       </button>
-      <template id="m-property"><p class="m-kicker">Investment Criteria</p><h2 class="m-title">Property</h2><p class="m-sub">Direct acquisitions of commercial real estate</p><div class="rows m-rows"><div class="r"><h3>Asset Types</h3><p>Office, retail, industrial, multifamily, mixed-use, affordable housing and hospitality properties, and ground lease fee interests nationwide.</p></div><div class="r"><h3>Situations</h3><p>Value-add acquisitions, vacancy and lease rollover, deferred maintenance, loan maturities and recapitalizations, bankruptcy and receivership sales, partnership dissolutions and estate sales, and time-sensitive dispositions.</p></div><div class="r"><h3>Transaction Size</h3><p>Up to $100 million per transaction.</p></div><div class="r"><h3>Markets</h3><p>Arizona, California, Colorado, Nevada, Oregon, Texas, Utah and Washington.</p></div><div class="r"><h3>Closing</h3><p>As few as 10 days, subject to title and diligence.</p></div><div class="r"><h3>Capital</h3><p>All-cash, with no financing contingencies. Proof of funds is available on request.</p></div><div class="r"><h3>Structure</h3><p>Conventional acquisitions, sale-leasebacks, seller participation and phased closings.</p></div></div><a class="btn btn-dark m-cta" href="/buildpark/submit">Submit an Opportunity</a></template>
+      <template id="m-property"><p class="m-kicker">Strategy</p><h2 class="m-title">Property</h2><p class="m-sub">Direct acquisitions of commercial real estate</p><div class="rows m-rows"><div class="r"><h3>Asset Types</h3><p>Office, retail, industrial, multifamily, mixed-use, affordable housing and hospitality properties, and ground lease fee interests nationwide.</p></div><div class="r"><h3>Business Plan</h3><p>After closing, the firm carries out a property-specific plan covering capital improvements, leasing, operations and, where appropriate, a change of use.</p></div><div class="r"><h3>Situations</h3><p>Value-add acquisitions, vacancy and lease rollover, deferred maintenance, loan maturities and recapitalizations, bankruptcy and receivership sales, partnership dissolutions and estate sales, and time-sensitive dispositions.</p></div><div class="r"><h3>Transaction Size</h3><p>Up to $100 million per transaction.</p></div><div class="r"><h3>Markets</h3><p>Arizona, California, Colorado, Nevada, Oregon, Texas, Utah and Washington.</p></div><div class="r"><h3>Closing</h3><p>As few as 10 days, subject to title and diligence.</p></div><div class="r"><h3>Capital</h3><p>All-cash, with no financing contingencies. Proof of funds is available on request.</p></div><div class="r"><h3>Structure</h3><p>Conventional acquisitions, sale-leasebacks, seller participation and phased closings.</p></div></div><a class="btn btn-dark m-cta" href="/buildpark/submit">Submit an Opportunity</a></template>
       <button type="button" class="card" data-card="notes" aria-haspopup="dialog">
         <span class="c-head"><span class="c-title">Notes &amp; Credit</span><span class="c-sub">Commercial mortgage loans and real estate credit</span></span>
         <ul class="c-list"><li class="c-row"><b>Performance</b>Performing, sub-performing and non-performing</li><li class="c-row"><b>Position</b>First- and junior-lien loans, and real estate&#8209;owned (REO) assets</li><li class="c-row"><b>Format</b>Individual loans and portfolios</li></ul>
         <span class="c-more">View Criteria</span>
       </button>
-      <template id="m-notes"><p class="m-kicker">Investment Criteria</p><h2 class="m-title">Notes &amp; Credit</h2><p class="m-sub">Commercial mortgage loans and real estate credit</p><div class="rows m-rows"><div class="r"><h3>Performance</h3><p>Performing, sub-performing and non-performing commercial mortgage loans.</p></div><div class="r"><h3>Position</h3><p>First- and junior-lien positions, and real estate&#8209;owned (REO) assets.</p></div><div class="r"><h3>Format</h3><p>Individual loans and portfolios.</p></div><div class="r"><h3>Evaluation</h3><p>Each loan is evaluated on its collateral, its purchase price and the realistic paths to resolution.</p></div><div class="r"><h3>Resolution</h3><p>Where a loan is in default, the firm can pursue a negotiated resolution with the borrower, a restructuring or ownership of the underlying property, as the situation warrants.</p></div><div class="r"><h3>Capital</h3><p>All-cash, with no financing contingencies.</p></div></div><a class="btn btn-dark m-cta" href="/buildpark/submit">Submit an Opportunity</a></template>
+      <template id="m-notes"><p class="m-kicker">Strategy</p><h2 class="m-title">Notes &amp; Credit</h2><p class="m-sub">Commercial mortgage loans and real estate credit</p><div class="rows m-rows"><div class="r"><h3>Performance</h3><p>Performing, sub-performing and non-performing commercial mortgage loans.</p></div><div class="r"><h3>Position</h3><p>First- and junior-lien positions, and real estate&#8209;owned (REO) assets.</p></div><div class="r"><h3>Format</h3><p>Individual loans and portfolios.</p></div><div class="r"><h3>Evaluation</h3><p>Each loan is evaluated on its collateral, its purchase price and the realistic paths to resolution.</p></div><div class="r"><h3>Resolution</h3><p>Where a loan is in default, the firm can pursue a negotiated resolution with the borrower, a restructuring or ownership of the underlying property, as the situation warrants.</p></div><div class="r"><h3>Capital</h3><p>All-cash, with no financing contingencies.</p></div></div><a class="btn btn-dark m-cta" href="/buildpark/submit">Submit an Opportunity</a></template>
       <button type="button" class="card" data-card="co-gp" aria-haspopup="dialog">
         <span class="c-head"><span class="c-title">Co-GP Investments</span><span class="c-sub">General partner equity alongside experienced sponsors</span></span>
         <ul class="c-list"><li class="c-row"><b>Role</b>A portion of the general partner&#8217;s equity commitment</li><li class="c-row"><b>BuildPark Provides</b>Capital, principal-level decisions and transaction experience</li><li class="c-row"><b>Sponsor Profile</b>Established track record, defined business plan and meaningful capital invested</li></ul>
         <span class="c-more">View Criteria</span>
       </button>
-      <template id="m-co-gp"><p class="m-kicker">Investment Criteria</p><h2 class="m-title">Co-GP Investments</h2><p class="m-sub">General partner equity alongside experienced sponsors</p><div class="rows m-rows"><div class="r"><h3>Role</h3><p>BuildPark invests alongside experienced real estate sponsors at the general partner level, contributing a portion of the general partner&#8217;s equity commitment along with transaction support, while the sponsor retains operational leadership.</p></div><div class="r"><h3>What BuildPark Provides</h3><p>Capital toward the general partner commitment, prompt decisions by the firm&#8217;s principals, and experience in acquisitions, structuring and financing.</p></div><div class="r"><h3>What BuildPark Looks For</h3><p>Sponsors with an established track record in the relevant asset class and market, a clearly defined business plan, and meaningful capital of their own invested in the transaction.</p></div><div class="r"><h3>Structure</h3><p>Single transactions and ongoing partnerships.</p></div></div><a class="btn btn-dark m-cta" href="/buildpark/submit">Submit an Opportunity</a></template>
+      <template id="m-co-gp"><p class="m-kicker">Strategy</p><h2 class="m-title">Co-GP Investments</h2><p class="m-sub">General partner equity alongside experienced sponsors</p><div class="rows m-rows"><div class="r"><h3>Role</h3><p>BuildPark invests alongside experienced real estate sponsors at the general partner level, contributing a portion of the general partner&#8217;s equity commitment along with transaction support, while the sponsor retains operational leadership.</p></div><div class="r"><h3>What BuildPark Provides</h3><p>Capital toward the general partner commitment, prompt decisions by the firm&#8217;s principals, and experience in acquisitions, structuring and financing.</p></div><div class="r"><h3>What BuildPark Looks For</h3><p>Sponsors with an established track record in the relevant asset class and market, a clearly defined business plan, and meaningful capital of their own invested in the transaction.</p></div><div class="r"><h3>Structure</h3><p>Single transactions and ongoing partnerships.</p></div></div><a class="btn btn-dark m-cta" href="/buildpark/submit">Submit an Opportunity</a></template>
     </div>
   </div></section>
   <section class="body-sec approach"><div class="wrap">
@@ -378,9 +384,8 @@ html.rv-on .rv.in{opacity:1;transform:none}
         <div class="r"><h3>Accommodation of seller objectives</h3><p>BuildPark acquires properties in their existing condition and accommodates seller timelines. The firm can structure transactions to address a seller's financial, tax and operational objectives.</p></div>
         <div class="r"><h3>Confidentiality</h3><p>Submissions, seller information and negotiations are handled with discretion.</p></div>
       </div>
-    <p class="sec-cta"><a class="arrow-link" href="/buildpark/submit">Submit an Opportunity</a></p>
   </div></section>
-  <div class="next"><div class="wrap"><a href="/buildpark/case-studies">Case Studies <svg viewBox="0 0 26 10" fill="none" stroke="currentColor"><path d="M0 5h25M21 1l4 4-4 4"/></svg></a></div></div>
+  <div class="next"><div class="wrap"><a class="arrow-link" href="/buildpark/case-studies">Case Studies</a></div></div>
 </div>
 
 
@@ -392,7 +397,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
   <div class="wrap">
     <div class="top">
       <div><a class="flogo" href="/buildpark/" aria-label="BuildPark Capital, home"><span class="logo"></span></a><p class="desc">A private real estate investment firm acquiring commercial property and real estate credit.</p></div>
-      <nav class="fl" aria-label="Footer"><a href="/buildpark/strategy">Strategy</a><a href="/buildpark/investment-criteria">Investment Criteria</a><a href="/buildpark/case-studies">Case Studies</a><a href="/buildpark/team">Team</a><a href="/buildpark/submit">Submit an Opportunity</a></nav>
+      <nav class="fl" aria-label="Footer"><a href="/buildpark/strategy">Strategy</a><a href="/buildpark/case-studies">Case Studies</a><a href="/buildpark/team">Team</a><a href="/buildpark/submit">Submit an Opportunity</a></nav>
     </div>
     <p class="disc">Nothing on this website constitutes an offer to sell or a solicitation of an offer to buy any security. Any such offer will be made only through definitive offering documents.</p>
     <p class="copy">&copy; 2026 BuildPark Capital. All rights reserved. &middot; Site by <a href="https://orellestudio.com" target="_blank" rel="noopener">Orélle</a></p>
@@ -462,8 +467,8 @@ d.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer.classList.c
 /* router (clean paths, each route file holds only its own page; others fetched on demand) */
 var cache={};
 function norm(p){if(BASE&&p.indexOf(BASE)===0)p=p.slice(BASE.length);p=p.replace(/index\.html$/,'').replace(/\/+$/,'');return p||'/'}
-var SUBS={'/investment-criteria/property':'property','/investment-criteria/notes':'notes','/investment-criteria/co-gp':'co-gp'};
-function baseOf(r){return SUBS[r]?'/investment-criteria':r}
+var SUBS={'/strategy/property':'property','/strategy/notes':'notes','/strategy/co-gp':'co-gp'};
+function baseOf(r){return SUBS[r]?'/strategy':r}
 function findPage(r){return d.querySelector('.page[data-route="'+baseOf(r)+'"]')}
 function show(r,push){
   var pg=findPage(r);
@@ -493,7 +498,7 @@ function wire(scope){
     if(curPage()&&curPage().getAttribute('data-route')===baseOf(r)&&SUBS[r]){if(drawer.classList.contains('open'))setMenu(false);if(d.activeElement&&d.activeElement.blur)d.activeElement.blur();history.pushState(null,'',BASE+r);openCard(SUBS[r],null);return}
     show(r,true);
   })}
-  var cards=scope.querySelectorAll('[data-card]');for(var j=0;j<cards.length;j++)cards[j].addEventListener('click',function(){var id=this.getAttribute('data-card');history.pushState(null,'',BASE+'/investment-criteria/'+id);openCard(id,this)});
+  var cards=scope.querySelectorAll('[data-card]');for(var j=0;j<cards.length;j++)cards[j].addEventListener('click',function(){var id=this.getAttribute('data-card');history.pushState(null,'',BASE+'/strategy/'+id);openCard(id,this)});
   var cue=scope.querySelector('.cue');if(cue)cue.addEventListener('click',function(){var m=d.getElementById('metrics');if(m)m.scrollIntoView({behavior:'smooth',block:'start'})});
 }
 wire(d);
@@ -526,7 +531,7 @@ function openCard(id,from){
 function closeCard(silent){
   if(!modal||modal.hidden)return;modal.hidden=true;
   if(d.body.style.position==='fixed'){d.body.style.cssText='';window.scrollTo({top:mSaved,behavior:'instant'})}
-  if(!silent){if(SUBS[norm(location.pathname)])history.pushState(null,'',BASE+'/investment-criteria');if(opener)opener.focus({preventScroll:true})}
+  if(!silent){if(SUBS[norm(location.pathname)])history.pushState(null,'',BASE+'/strategy');if(opener)opener.focus({preventScroll:true})}
 }
 if(modal){modal.addEventListener('click',function(e){if(e.target.closest('[data-close]'))closeCard()});
   d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeCard()})}

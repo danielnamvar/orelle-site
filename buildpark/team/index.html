@@ -197,6 +197,7 @@ html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 .banner h1{color:#fff;font-size:clamp(2rem,3.8vw,3.25rem);text-transform:uppercase;letter-spacing:.05em}
 .page.on .banner h1{animation:up .7s var(--ease) both}
 .intro{padding:clamp(56px,7vw,88px) 0 0}
+.intro .intro-2{margin-top:1em}
 .intro p{font-size:clamp(1.1875rem,1.7vw,1.4375rem);line-height:1.55;color:var(--ink);max-width:38em;margin:0}
 .body-sec{padding:clamp(48px,6vw,80px) 0 clamp(72px,9vw,112px)}
 
@@ -206,7 +207,7 @@ html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 .bh{font-family:'Frank Ruhl Libre',Georgia,serif;font-weight:400;font-size:.8125rem;line-height:1;color:#fff;letter-spacing:.02em;white-space:nowrap;user-select:none}
 .menu-btn .bh{margin-left:16px}
 .bh-desk{flex:0 0 auto}
-.next-dark{background:var(--ink-2);padding-top:0}.next-dark a{border-color:rgba(255,255,255,.6);color:#fff}.next-dark a:hover{background:#fff;color:var(--ink)}
+.next-dark{background:var(--ink-2)}.next-dark a.arrow-link{color:var(--steel)}
 .btn-outline{background:transparent;border-color:var(--ink);color:var(--ink)}.btn-outline:hover{background:var(--ink);color:#fff}
 .sec-lead{font-size:1.1875rem;line-height:1.55;color:var(--ink);max-width:38em;margin-bottom:34px}
 #acquisitions,#co-gp{scroll-margin-top:calc(var(--navh) + 8px)}
@@ -277,9 +278,7 @@ nav.links .sub a:hover{color:var(--steel)}
 
 /* next page */
 .next{padding:0 0 clamp(72px,9vw,112px)}
-.next a{display:inline-flex;align-items:center;gap:14px;min-height:48px;padding:12px 22px 12px 24px;border:1px solid var(--ink);color:var(--ink);text-decoration:none;font:600 .8125rem/1 var(--label);letter-spacing:.12em;text-transform:uppercase;transition:background .2s,color .2s}
-.next a svg{width:26px;height:10px}
-.next a:hover{background:var(--ink);color:#fff}
+.next a.arrow-link{font-size:.8125rem}
 
 /* ---------- Footer ---------- */
 footer.site{background:var(--ink);color:rgba(255,255,255,.7);padding:56px 0 34px;font-size:.9375rem}
@@ -319,8 +318,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
   <div class="bar">
     <a class="brand" href="/buildpark/" aria-label="BuildPark Capital, home"><span class="logo"></span></a>
     <nav class="links" aria-label="Main">
-      <a href="/buildpark/strategy">Strategy</a>
-      <div class="dd"><a href="/buildpark/investment-criteria" aria-haspopup="true">Investment Criteria</a><div class="sub"><a href="/buildpark/investment-criteria/property">Property</a><a href="/buildpark/investment-criteria/notes">Notes &amp; Credit</a><a href="/buildpark/investment-criteria/co-gp">Co-GP Investments</a></div></div>
+      <div class="dd"><a href="/buildpark/strategy" aria-haspopup="true">Strategy</a><div class="sub"><a href="/buildpark/strategy/property">Property</a><a href="/buildpark/strategy/notes">Notes &amp; Credit</a><a href="/buildpark/strategy/co-gp">Co-GP Investments</a></div></div>
       <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
       <a class="nav-cta" href="/buildpark/submit">Submit an Opportunity</a>
@@ -333,8 +331,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
     <nav aria-label="Mobile">
       <a href="/buildpark/">Home</a>
       <a href="/buildpark/strategy">Strategy</a>
-      <a href="/buildpark/investment-criteria">Investment Criteria</a>
-      <div class="m-sub"><a href="/buildpark/investment-criteria/property">Property</a><a href="/buildpark/investment-criteria/notes">Notes &amp; Credit</a><a href="/buildpark/investment-criteria/co-gp">Co-GP Investments</a></div>
+      <div class="m-sub"><a href="/buildpark/strategy/property">Property</a><a href="/buildpark/strategy/notes">Notes &amp; Credit</a><a href="/buildpark/strategy/co-gp">Co-GP Investments</a></div>
       <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
     </nav>
@@ -348,7 +345,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
   <section class="banner"><div class="media"><div class="ph" style="background-image:url(/buildpark/assets/team.jpg)"></div></div><div class="wrap"><h1>Team</h1></div></section>
   <section class="intro"><div class="wrap"><p>BuildPark's team brings experience in real estate investment, lending, capital markets and law.</p></div></section>
   <section class="body-sec"><div class="wrap"><div class="people" id="people"><div class="person"><div><div class="nm">John Harounian</div></div><div></div></div><div class="person"><div><div class="nm">Reid Breitman</div><div class="role">Principal</div></div><div></div></div><div class="person"><div><div class="nm">Nick Klein</div><div class="role">General Counsel</div></div><div><p>Nick Klein serves as General Counsel to BuildPark, advising on acquisitions, transaction structuring and corporate matters. He has practiced law since 1986.</p></div></div><div class="person"><div><div class="nm">Steve Adler</div></div><div></div></div><div class="person"><div><div class="nm">Dan Zuckerman</div></div><div></div></div><div class="person"><div><div class="nm">Daniel Namvar</div><div class="role">Analyst</div></div><div><p>Daniel Namvar supports BuildPark’s underwriting, transaction structuring and capital markets activity. He has more than a decade of experience in commercial real estate finance, including private lending, debt placement and note acquisitions.</p></div></div></div></div></section>
-  <div class="next"><div class="wrap"><a href="/buildpark/submit">Submit an Opportunity <svg viewBox="0 0 26 10" fill="none" stroke="currentColor"><path d="M0 5h25M21 1l4 4-4 4"/></svg></a></div></div>
+  <div class="next"><div class="wrap"><a class="arrow-link" href="/buildpark/submit">Submit an Opportunity</a></div></div>
 </div>
 
 
@@ -360,7 +357,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
   <div class="wrap">
     <div class="top">
       <div><a class="flogo" href="/buildpark/" aria-label="BuildPark Capital, home"><span class="logo"></span></a><p class="desc">A private real estate investment firm acquiring commercial property and real estate credit.</p></div>
-      <nav class="fl" aria-label="Footer"><a href="/buildpark/strategy">Strategy</a><a href="/buildpark/investment-criteria">Investment Criteria</a><a href="/buildpark/case-studies">Case Studies</a><a href="/buildpark/team">Team</a><a href="/buildpark/submit">Submit an Opportunity</a></nav>
+      <nav class="fl" aria-label="Footer"><a href="/buildpark/strategy">Strategy</a><a href="/buildpark/case-studies">Case Studies</a><a href="/buildpark/team">Team</a><a href="/buildpark/submit">Submit an Opportunity</a></nav>
     </div>
     <p class="disc">Nothing on this website constitutes an offer to sell or a solicitation of an offer to buy any security. Any such offer will be made only through definitive offering documents.</p>
     <p class="copy">&copy; 2026 BuildPark Capital. All rights reserved. &middot; Site by <a href="https://orellestudio.com" target="_blank" rel="noopener">Orélle</a></p>
@@ -430,8 +427,8 @@ d.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer.classList.c
 /* router (clean paths, each route file holds only its own page; others fetched on demand) */
 var cache={};
 function norm(p){if(BASE&&p.indexOf(BASE)===0)p=p.slice(BASE.length);p=p.replace(/index\.html$/,'').replace(/\/+$/,'');return p||'/'}
-var SUBS={'/investment-criteria/property':'property','/investment-criteria/notes':'notes','/investment-criteria/co-gp':'co-gp'};
-function baseOf(r){return SUBS[r]?'/investment-criteria':r}
+var SUBS={'/strategy/property':'property','/strategy/notes':'notes','/strategy/co-gp':'co-gp'};
+function baseOf(r){return SUBS[r]?'/strategy':r}
 function findPage(r){return d.querySelector('.page[data-route="'+baseOf(r)+'"]')}
 function show(r,push){
   var pg=findPage(r);
@@ -461,7 +458,7 @@ function wire(scope){
     if(curPage()&&curPage().getAttribute('data-route')===baseOf(r)&&SUBS[r]){if(drawer.classList.contains('open'))setMenu(false);if(d.activeElement&&d.activeElement.blur)d.activeElement.blur();history.pushState(null,'',BASE+r);openCard(SUBS[r],null);return}
     show(r,true);
   })}
-  var cards=scope.querySelectorAll('[data-card]');for(var j=0;j<cards.length;j++)cards[j].addEventListener('click',function(){var id=this.getAttribute('data-card');history.pushState(null,'',BASE+'/investment-criteria/'+id);openCard(id,this)});
+  var cards=scope.querySelectorAll('[data-card]');for(var j=0;j<cards.length;j++)cards[j].addEventListener('click',function(){var id=this.getAttribute('data-card');history.pushState(null,'',BASE+'/strategy/'+id);openCard(id,this)});
   var cue=scope.querySelector('.cue');if(cue)cue.addEventListener('click',function(){var m=d.getElementById('metrics');if(m)m.scrollIntoView({behavior:'smooth',block:'start'})});
 }
 wire(d);
@@ -494,7 +491,7 @@ function openCard(id,from){
 function closeCard(silent){
   if(!modal||modal.hidden)return;modal.hidden=true;
   if(d.body.style.position==='fixed'){d.body.style.cssText='';window.scrollTo({top:mSaved,behavior:'instant'})}
-  if(!silent){if(SUBS[norm(location.pathname)])history.pushState(null,'',BASE+'/investment-criteria');if(opener)opener.focus({preventScroll:true})}
+  if(!silent){if(SUBS[norm(location.pathname)])history.pushState(null,'',BASE+'/strategy');if(opener)opener.focus({preventScroll:true})}
 }
 if(modal){modal.addEventListener('click',function(e){if(e.target.closest('[data-close]'))closeCard()});
   d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeCard()})}
