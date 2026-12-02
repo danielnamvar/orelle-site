@@ -32,6 +32,7 @@
 })();
 </script>
 <style>
+@font-face{font-family:'EB Garamond';font-weight:400;font-display:swap;src:url(/buildpark/fonts/eb-garamond-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'EB Garamond';font-weight:500;font-display:swap;src:url(/buildpark/fonts/eb-garamond-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'EB Garamond';font-weight:600;font-display:swap;src:url(/buildpark/fonts/eb-garamond-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Montserrat';font-weight:500;font-display:swap;src:url(/buildpark/fonts/montserrat-latin-500-normal.woff2) format('woff2')}
@@ -120,7 +121,7 @@ main{display:block}
 .hero .media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(15,31,51,.86) 0%,rgba(15,31,51,.58) 48%,rgba(15,31,51,.22) 100%),linear-gradient(0deg,rgba(15,31,51,.55) 0%,rgba(15,31,51,0) 45%)}
 .hero .content{position:relative;z-index:1;max-width:var(--max);margin:0 auto;padding:calc(var(--navh) + 40px) var(--pad) clamp(40px,7vh,72px);min-height:max(var(--vph,100svh),min(78vw,820px),560px);display:flex;flex-direction:column;justify-content:flex-end}
 .hero h1{color:#fff;font-size:clamp(2.75rem,5.8vw,5rem);line-height:1.02;max-width:13ch;margin-bottom:22px}
-.hero .lead{font-size:clamp(1.0625rem,1.5vw,1.3125rem);line-height:1.55;max-width:40em;color:rgba(255,255,255,.88);margin-bottom:34px}
+.hero .lead{font-family:var(--head);font-weight:400;font-size:clamp(1.3125rem,1.9vw,1.625rem);line-height:1.45;max-width:34em;color:rgba(255,255,255,.9);margin-bottom:34px}
 .hero .row{display:flex;justify-content:space-between;align-items:center;gap:24px}
 .cue{display:flex;align-items:center;gap:14px;color:#fff;background:none;border:0;cursor:pointer;padding:0;height:48px;transition:opacity .4s}
 .cue .lbl{font:600 9px/1 var(--label);letter-spacing:.3em;text-transform:uppercase}
@@ -138,7 +139,7 @@ html.boot-seq #p-home .hero h1,html.boot-seq #p-home .hero .lead{animation:up .9
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(1){animation:up .7s var(--ease) .85s both}
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(2){animation:up .7s var(--ease) .97s both}
 html.boot-seq nav.links>*,html.boot-seq .menu-btn{animation:fade .6s var(--ease) both}
-html.boot-seq nav.links>:nth-child(1){animation-delay:1.25s}html.boot-seq nav.links>:nth-child(2){animation-delay:1.32s}html.boot-seq nav.links>:nth-child(3){animation-delay:1.39s}html.boot-seq nav.links>:nth-child(4){animation-delay:1.46s}html.boot-seq nav.links>:nth-child(5){animation-delay:1.53s}html.boot-seq .menu-btn{animation-delay:1.25s}html.boot-seq nav.links>:nth-child(6){animation-delay:1.6s}
+html.boot-seq nav.links>:nth-child(1){animation-delay:1.25s}html.boot-seq nav.links>:nth-child(2){animation-delay:1.32s}html.boot-seq nav.links>:nth-child(3){animation-delay:1.39s}html.boot-seq nav.links>:nth-child(4){animation-delay:1.46s}html.boot-seq nav.links>:nth-child(5){animation-delay:1.53s}html.boot-seq .menu-btn{animation-delay:1.25s}html.boot-seq nav.links>:nth-child(6){animation-delay:1.6s}html.boot-seq nav.links>:nth-child(7){animation-delay:1.67s}
 html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 
 /* ---------- Metrics ---------- */
@@ -198,7 +199,7 @@ html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 .page.on .banner h1{animation:up .7s var(--ease) both}
 .intro{padding:clamp(56px,7vw,88px) 0 0}
 .intro .intro-2{margin-top:1em}
-.intro p{font-size:clamp(1.1875rem,1.7vw,1.4375rem);line-height:1.55;color:var(--ink);max-width:38em;margin:0}
+.intro p{font-family:var(--head);font-weight:400;font-size:clamp(1.375rem,2vw,1.6875rem);line-height:1.45;color:var(--ink);max-width:38em;margin:0}
 .body-sec{padding:clamp(48px,6vw,80px) 0 clamp(72px,9vw,112px)}
 
 .sec-h{font-size:clamp(1.5rem,2.4vw,2rem);margin-bottom:22px}
@@ -223,18 +224,16 @@ nav.links .sub a:hover{color:var(--steel)}
 .drawer .m-sub a{display:block;font:500 .8125rem/1 var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--steel);text-decoration:none;padding:12px 0}
 .cards-sec{padding:clamp(44px,5vw,64px) 0 0}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-.card{position:relative;z-index:0;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid var(--rule);box-shadow:0 1px 2px rgba(15,31,51,.05),0 6px 16px rgba(15,31,51,.08);padding:0 34px 32px;cursor:pointer;border-radius:0;transition:box-shadow .25s ease-out,transform .25s ease-out,border-color .25s}
-.card:hover,.card:focus-visible{z-index:1;border-color:var(--harbor);box-shadow:0 2px 4px rgba(15,31,51,.06),0 12px 28px rgba(15,31,51,.13);transform:translateY(-3px);outline:none}
-.c-head{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:128px;margin:0 -34px;padding:26px 34px 22px;border-bottom:1px solid var(--rule)}
-.c-title{font:500 1.75rem/1.1 var(--head);color:var(--ink)}
-.c-sub{font-size:.9375rem;line-height:1.4;color:var(--grey)}
-.c-list{list-style:none;margin:0;padding:26px 0 0;display:grid;grid-auto-rows:minmax(92px,auto);align-content:start}
-.c-row{font-size:1.0625rem;line-height:1.45;color:var(--ink);padding-bottom:12px}
-.c-row b{display:block;font:600 .6875rem/1.4 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:4px}
-.c-more{margin-top:auto;padding-top:22px;font:600 .8125rem/1 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--harbor);display:inline-flex;align-items:center;gap:10px}
-.c-more::after{content:"";width:22px;height:1px;background:currentColor;transition:width .2s}
-.card:hover .c-more::after{width:34px}
-@media (max-width:1023.98px){.cards{grid-template-columns:1fr;gap:20px}.c-head{min-height:0}.c-list{grid-auto-rows:auto}.card{padding:0 24px 24px}.c-head{margin:0 -24px;padding:22px 24px 18px}}
+.cards{display:grid;grid-template-columns:1fr;gap:28px}
+.card{display:grid;grid-template-columns:minmax(220px,1fr) 2.6fr;gap:12px 56px;background:#fff;border:1px solid var(--rule);box-shadow:0 1px 2px rgba(15,31,51,.05),0 6px 16px rgba(15,31,51,.08);padding:40px 44px 26px;scroll-margin-top:calc(var(--navh) + 20px)}
+.c-head{padding-top:14px}
+.c-title{font:500 2rem/1.1 var(--head);color:var(--ink);margin:0 0 10px}
+.c-sub{font-size:.9375rem;line-height:1.45;color:var(--grey);margin:0}
+.c-rows{border-top:0;margin:0}
+.c-rows .r{grid-template-columns:minmax(150px,1fr) 2.4fr;gap:6px 36px;padding:16px 0}
+.c-rows .r:last-child{border-bottom:0}
+.c-rows .r h3{font:600 .6875rem/1.5 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--grey);padding-top:4px}
+@media (max-width:1023.98px){.card{grid-template-columns:1fr;padding:28px 24px 14px}.c-head{padding-top:0;padding-bottom:6px;border-bottom:1px solid var(--rule)}.c-rows .r{grid-template-columns:1fr;gap:4px}}
 .approach{padding-top:clamp(64px,8vw,104px)}
 .modal{position:fixed;inset:0;z-index:200}
 .modal[hidden]{display:none}
@@ -319,6 +318,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
     <a class="brand" href="/buildpark/" aria-label="BuildPark Capital, home"><span class="logo"></span></a>
     <nav class="links" aria-label="Main">
       <div class="dd"><a href="/buildpark/strategy" aria-haspopup="true">Strategy</a><div class="sub"><a href="/buildpark/strategy/property">Property</a><a href="/buildpark/strategy/notes">Notes &amp; Credit</a><a href="/buildpark/strategy/co-gp">Co-GP Investments</a></div></div>
+      <a href="/buildpark/investors">Investors</a>
       <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
       <a class="nav-cta" href="/buildpark/submit">Submit an Opportunity</a>
@@ -332,6 +332,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
       <a href="/buildpark/">Home</a>
       <a href="/buildpark/strategy">Strategy</a>
       <div class="m-sub"><a href="/buildpark/strategy/property">Property</a><a href="/buildpark/strategy/notes">Notes &amp; Credit</a><a href="/buildpark/strategy/co-gp">Co-GP Investments</a></div>
+      <a href="/buildpark/investors">Investors</a>
       <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
     </nav>
@@ -351,13 +352,11 @@ html.rv-on .rv.in{opacity:1;transform:none}
 
 </main>
 
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-t" hidden><div class="modal-bg" data-close></div><div class="modal-panel"><button type="button" class="modal-x" data-close aria-label="Close">&times;</button><div id="m-body"></div></div></div>
-
 <footer class="site">
   <div class="wrap">
     <div class="top">
       <div><a class="flogo" href="/buildpark/" aria-label="BuildPark Capital, home"><span class="logo"></span></a><p class="desc">A private real estate investment firm acquiring commercial property and real estate credit.</p></div>
-      <nav class="fl" aria-label="Footer"><a href="/buildpark/strategy">Strategy</a><a href="/buildpark/case-studies">Case Studies</a><a href="/buildpark/team">Team</a><a href="/buildpark/submit">Submit an Opportunity</a></nav>
+      <nav class="fl" aria-label="Footer"><a href="/buildpark/strategy">Strategy</a><a href="/buildpark/investors">Investors</a><a href="/buildpark/case-studies">Case Studies</a><a href="/buildpark/team">Team</a><a href="/buildpark/submit">Submit an Opportunity</a></nav>
     </div>
     <p class="disc">Nothing on this website constitutes an offer to sell or a solicitation of an offer to buy any security. Any such offer will be made only through definitive offering documents.</p>
     <p class="copy">&copy; 2026 BuildPark Capital. All rights reserved. &middot; Site by <a href="https://orellestudio.com" target="_blank" rel="noopener">Orélle</a></p>
@@ -444,7 +443,7 @@ function show(r,push){
   d.title=pg.getAttribute('data-title');
   var can=d.querySelector('link[rel=canonical]');if(can)can.href='https://buildpark.com'+(r==='/'?'/':r);
   if(push)history.pushState({r:r},'',BASE+(r==='/'?'/':r));
-  window.scrollTo({top:0,behavior:'instant'});if(SUBS[r])openCard(SUBS[r],null);else if(modal&&!modal.hidden)closeCard(true);
+  window.scrollTo({top:0,behavior:'instant'});if(SUBS[r]){var ce=d.getElementById(SUBS[r]);if(ce)setTimeout(function(){ce.scrollIntoView({behavior:push?'smooth':'instant',block:'start'})},push?40:0)}
   var as=d.querySelectorAll('header.site a, footer.site a');for(var i=0;i<as.length;i++){var h=as[i].getAttribute('href');if(h&&h.charAt(0)==='/'){if(norm(h)!=='/'&&(norm(h)===r||(norm(h)===baseOf(r)&&!as[i].closest('.sub,.m-sub'))))as[i].setAttribute('aria-current','page');else as[i].removeAttribute('aria-current')}}
   if(r==='/')startHero();
   reveal(pg);onScroll();
@@ -455,10 +454,9 @@ function wire(scope){
     if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||this.target)return;
     var r=norm(this.getAttribute('href'));e.preventDefault();
     if(curPage()&&curPage().getAttribute('data-route')===r&&!drawer.classList.contains('open')){window.scrollTo({top:0,behavior:'smooth'});return}
-    if(curPage()&&curPage().getAttribute('data-route')===baseOf(r)&&SUBS[r]){if(drawer.classList.contains('open'))setMenu(false);if(d.activeElement&&d.activeElement.blur)d.activeElement.blur();history.pushState(null,'',BASE+r);openCard(SUBS[r],null);return}
+    if(curPage()&&curPage().getAttribute('data-route')===baseOf(r)&&SUBS[r]){if(drawer.classList.contains('open'))setMenu(false);if(d.activeElement&&d.activeElement.blur)d.activeElement.blur();history.pushState(null,'',BASE+r);d.getElementById(SUBS[r]).scrollIntoView({behavior:'smooth',block:'start'});return}
     show(r,true);
   })}
-  var cards=scope.querySelectorAll('[data-card]');for(var j=0;j<cards.length;j++)cards[j].addEventListener('click',function(){var id=this.getAttribute('data-card');history.pushState(null,'',BASE+'/strategy/'+id);openCard(id,this)});
   var cue=scope.querySelector('.cue');if(cue)cue.addEventListener('click',function(){var m=d.getElementById('metrics');if(m)m.scrollIntoView({behavior:'smooth',block:'start'})});
 }
 wire(d);
@@ -478,30 +476,12 @@ function startHero(){
   vids[0].addEventListener('loadedmetadata',function(){play(0)},{once:true});
 }
 
-/* card modal */
-var modal=d.getElementById('modal'),mBody=d.getElementById('m-body'),opener=null,mSaved=0;
-function openCard(id,from){
-  var t=d.getElementById('m-'+id);if(!t||!modal)return;
-  opener=from||d.querySelector('[data-card="'+id+'"]');
-  mBody.innerHTML='';mBody.appendChild(t.content.cloneNode(true));var h=mBody.querySelector('.m-title');if(h)h.id='m-t';
-  wire(mBody);
-  if(modal.hidden){mSaved=window.scrollY;d.body.style.cssText='position:fixed;top:-'+mSaved+'px;left:0;right:0;width:100%'}
-  modal.hidden=false;modal.querySelector('.modal-panel').scrollTop=0;modal.querySelector('.modal-x').focus({preventScroll:true});
-}
-function closeCard(silent){
-  if(!modal||modal.hidden)return;modal.hidden=true;
-  if(d.body.style.position==='fixed'){d.body.style.cssText='';window.scrollTo({top:mSaved,behavior:'instant'})}
-  if(!silent){if(SUBS[norm(location.pathname)])history.pushState(null,'',BASE+'/strategy');if(opener)opener.focus({preventScroll:true})}
-}
-if(modal){modal.addEventListener('click',function(e){if(e.target.closest('[data-close]'))closeCard()});
-  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeCard()})}
-
 /* reveal */
 var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
 function reveal(pg){
   if(!io||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
   html.classList.add('rv-on');
-  var els=pg.querySelectorAll('.band .wrap>*, .rows>.r, .people>.person, .cards>.card');
+  var els=pg.querySelectorAll('.band .wrap>*, .body-sec .rows>.r, .people>.person, .cards>.card');
   for(var i=0;i<els.length;i++){if(!els[i].classList.contains('in')){els[i].classList.add('rv');io.observe(els[i])}}
 }
 
