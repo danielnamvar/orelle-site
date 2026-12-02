@@ -139,7 +139,7 @@ html.boot-seq #p-home .hero h1,html.boot-seq #p-home .hero .lead{animation:up .9
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(1){animation:up .7s var(--ease) .85s both}
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(2){animation:up .7s var(--ease) .97s both}
 html.boot-seq nav.links>*,html.boot-seq .menu-btn{animation:fade .6s var(--ease) both}
-html.boot-seq nav.links>:nth-child(1){animation-delay:1.25s}html.boot-seq nav.links>:nth-child(2){animation-delay:1.32s}html.boot-seq nav.links>:nth-child(3){animation-delay:1.39s}html.boot-seq nav.links>:nth-child(4){animation-delay:1.46s}html.boot-seq nav.links>:nth-child(5){animation-delay:1.53s}html.boot-seq .menu-btn{animation-delay:1.25s}html.boot-seq nav.links>:nth-child(6){animation-delay:1.6s}html.boot-seq nav.links>:nth-child(7){animation-delay:1.67s}
+html.boot-seq nav.links>:nth-child(1){animation-delay:1.25s}html.boot-seq nav.links>:nth-child(2){animation-delay:1.32s}html.boot-seq nav.links>:nth-child(3){animation-delay:1.39s}html.boot-seq nav.links>:nth-child(4){animation-delay:1.46s}html.boot-seq nav.links>:nth-child(5){animation-delay:1.53s}html.boot-seq .menu-btn{animation-delay:1.25s}html.boot-seq nav.links>:nth-child(6){animation-delay:1.6s}html.boot-seq nav.links>:nth-child(7){animation-delay:1.67s}html.boot-seq nav.links>:nth-child(8){animation-delay:1.74s}
 html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 
 /* ---------- Metrics ---------- */
@@ -224,16 +224,17 @@ nav.links .sub a:hover{color:var(--steel)}
 .drawer .m-sub a{display:block;font:500 .8125rem/1 var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--steel);text-decoration:none;padding:12px 0}
 .cards-sec{padding:clamp(44px,5vw,64px) 0 0}
 .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
-.cards{display:grid;grid-template-columns:1fr;gap:28px}
-.card{display:grid;grid-template-columns:minmax(220px,1fr) 2.6fr;gap:12px 56px;background:#fff;border:1px solid var(--rule);box-shadow:0 1px 2px rgba(15,31,51,.05),0 6px 16px rgba(15,31,51,.08);padding:40px 44px 26px;scroll-margin-top:calc(var(--navh) + 20px)}
-.c-head{padding-top:14px}
-.c-title{font:500 2rem/1.1 var(--head);color:var(--ink);margin:0 0 10px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;align-items:stretch}
+.card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--rule);box-shadow:0 1px 2px rgba(15,31,51,.05),0 6px 16px rgba(15,31,51,.08);padding:34px 32px 18px;scroll-margin-top:calc(var(--navh) + 20px)}
+.c-head{padding-bottom:20px;border-bottom:1px solid var(--rule);min-height:118px;display:flex;flex-direction:column;justify-content:flex-end}
+.c-title{font:500 1.875rem/1.1 var(--head);color:var(--ink);margin:0 0 10px}
 .c-sub{font-size:.9375rem;line-height:1.45;color:var(--grey);margin:0}
 .c-rows{border-top:0;margin:0}
-.c-rows .r{grid-template-columns:minmax(150px,1fr) 2.4fr;gap:6px 36px;padding:16px 0}
+.c-rows .r{grid-template-columns:1fr;gap:4px;padding:14px 0}
+.c-rows .r p{font-size:1rem;line-height:1.5}
 .c-rows .r:last-child{border-bottom:0}
-.c-rows .r h3{font:600 .6875rem/1.5 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--grey);padding-top:4px}
-@media (max-width:1023.98px){.card{grid-template-columns:1fr;padding:28px 24px 14px}.c-head{padding-top:0;padding-bottom:6px;border-bottom:1px solid var(--rule)}.c-rows .r{grid-template-columns:1fr;gap:4px}}
+.c-rows .r h3{font:600 .6875rem/1.5 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--grey)}
+@media (max-width:1023.98px){.cards{grid-template-columns:1fr}.card{padding:28px 24px 14px}.c-head{min-height:0;padding-bottom:14px}}
 .approach{padding-top:clamp(64px,8vw,104px)}
 .modal{position:fixed;inset:0;z-index:200}
 .modal[hidden]{display:none}
@@ -317,10 +318,11 @@ html.rv-on .rv.in{opacity:1;transform:none}
   <div class="bar">
     <a class="brand" href="/buildpark/" aria-label="BuildPark Capital, home"><span class="logo"></span></a>
     <nav class="links" aria-label="Main">
+      <a href="/buildpark/">Home</a>
       <div class="dd"><a href="/buildpark/strategy" aria-haspopup="true">Strategy</a><div class="sub"><a href="/buildpark/strategy/property">Property</a><a href="/buildpark/strategy/notes">Notes &amp; Credit</a><a href="/buildpark/strategy/co-gp">Co-GP Investments</a></div></div>
-      <a href="/buildpark/investors">Investors</a>
-      <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
+      <a href="/buildpark/case-studies">Case Studies</a>
+      <a href="/buildpark/investors">Investors</a>
       <a class="nav-cta" href="/buildpark/submit">Submit an Opportunity</a>
       <span class="bh bh-desk" dir="rtl" lang="he" aria-hidden="true">ב״ה</span>
     </nav>
@@ -332,9 +334,9 @@ html.rv-on .rv.in{opacity:1;transform:none}
       <a href="/buildpark/">Home</a>
       <a href="/buildpark/strategy">Strategy</a>
       <div class="m-sub"><a href="/buildpark/strategy/property">Property</a><a href="/buildpark/strategy/notes">Notes &amp; Credit</a><a href="/buildpark/strategy/co-gp">Co-GP Investments</a></div>
-      <a href="/buildpark/investors">Investors</a>
-      <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
+      <a href="/buildpark/case-studies">Case Studies</a>
+      <a href="/buildpark/investors">Investors</a>
     </nav>
     <div class="btns"><a class="btn btn-primary" href="/buildpark/submit">Submit an Opportunity</a></div>
   </div>
@@ -381,7 +383,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
   <div class="wrap">
     <div class="top">
       <div><a class="flogo" href="/buildpark/" aria-label="BuildPark Capital, home"><span class="logo"></span></a><p class="desc">A private real estate investment firm acquiring commercial property and real estate credit.</p></div>
-      <nav class="fl" aria-label="Footer"><a href="/buildpark/strategy">Strategy</a><a href="/buildpark/investors">Investors</a><a href="/buildpark/case-studies">Case Studies</a><a href="/buildpark/team">Team</a><a href="/buildpark/submit">Submit an Opportunity</a></nav>
+      <nav class="fl" aria-label="Footer"><a href="/buildpark/strategy">Strategy</a><a href="/buildpark/team">Team</a><a href="/buildpark/case-studies">Case Studies</a><a href="/buildpark/investors">Investors</a><a href="/buildpark/submit">Submit an Opportunity</a></nav>
     </div>
     <p class="disc">Nothing on this website constitutes an offer to sell or a solicitation of an offer to buy any security. Any such offer will be made only through definitive offering documents.</p>
     <p class="copy">&copy; 2026 BuildPark Capital. All rights reserved. &middot; Site by <a href="https://orellestudio.com" target="_blank" rel="noopener">Orélle</a></p>
