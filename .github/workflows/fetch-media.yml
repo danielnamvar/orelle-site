@@ -1,0 +1,22 @@
+name: fetch-media
+on:
+  push:
+    paths: ['.github/workflows/fetch-media.yml']
+permissions:
+  contents: write
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download Pexels clips (Pexels license)
+        run: |
+          mkdir -p _incoming
+          curl -fsSL -A "Mozilla/5.0" -o _incoming/industrial.mp4 https://videos.pexels.com/video-files/31319208/13369861_1920_1080_60fps.mp4
+          curl -fsSL -A "Mozilla/5.0" -o _incoming/medical.mp4 https://videos.pexels.com/video-files/32521679/13868703_1920_1080_24fps.mp4
+          curl -fsSL -A "Mozilla/5.0" -o _incoming/apartments.mp4 https://videos.pexels.com/video-files/33350039/14200444_1920_1080_60fps.mp4
+          ls -la _incoming
+      - name: Commit
+        run: |
+          git config user.name "Claude"; git config user.email "noreply@anthropic.com"
+          git add _incoming; git commit -m "Temporary: raw Pexels clips for BuildPark" && git push
