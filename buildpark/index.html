@@ -85,7 +85,7 @@ nav.links a.nav-cta[aria-current="page"]{border-color:#fff}
 .drawer .contact a{color:var(--steel);text-decoration:none;display:block}
 .drawer .btns{margin-top:28px}
 @media (min-width:960px) and (max-width:1099.98px){nav.links{gap:22px}nav.links a{font-size:.75rem;letter-spacing:.1em}}
-@media (max-width:959.98px){nav.links{display:none}.menu-btn{display:block}:root{--navh:68px}.logo{height:21px}}
+@media (max-width:959.98px){nav.links{display:none}.menu-btn{display:block;margin-right:0}.bh{margin-left:16px}:root{--navh:68px}.logo{height:21px}}
 @media (min-width:960px){.drawer{display:none}}
 
 /* ---------- Buttons ---------- */
@@ -134,7 +134,7 @@ html.boot-seq #p-home .hero h1,html.boot-seq #p-home .hero .lead{animation:up .9
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(1){animation:up .7s var(--ease) .85s both}
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(2){animation:up .7s var(--ease) .97s both}
 html.boot-seq nav.links a,html.boot-seq .menu-btn{animation:fade .6s var(--ease) both}
-html.boot-seq nav.links a:nth-child(1){animation-delay:1.25s}html.boot-seq nav.links a:nth-child(2){animation-delay:1.32s}html.boot-seq nav.links a:nth-child(3){animation-delay:1.39s}html.boot-seq nav.links a:nth-child(4){animation-delay:1.46s}html.boot-seq nav.links a:nth-child(5){animation-delay:1.53s}html.boot-seq .menu-btn{animation-delay:1.25s}
+html.boot-seq nav.links a:nth-child(1){animation-delay:1.25s}html.boot-seq nav.links a:nth-child(2){animation-delay:1.32s}html.boot-seq nav.links a:nth-child(3){animation-delay:1.39s}html.boot-seq nav.links a:nth-child(4){animation-delay:1.46s}html.boot-seq nav.links a:nth-child(5){animation-delay:1.53s}html.boot-seq .menu-btn,html.boot-seq header.site .bh{animation-delay:1.25s}html.boot-seq header.site .bh{animation:fade .6s var(--ease) 1.6s both}
 html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 
 /* ---------- Metrics ---------- */
@@ -196,6 +196,10 @@ html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 .intro p{font-size:clamp(1.1875rem,1.7vw,1.4375rem);line-height:1.55;color:var(--ink);max-width:38em;margin:0}
 .body-sec{padding:clamp(48px,6vw,80px) 0 clamp(72px,9vw,112px)}
 
+.sec-h{font-size:clamp(1.5rem,2.4vw,2rem);margin-bottom:22px}
+.sec-h2{margin-top:clamp(56px,7vw,88px)}
+.sec-cta{margin:34px 0 0}
+.bh{font:500 1.0625rem/1 'Frank Ruhl Libre',serif;color:#fff;margin-left:28px;position:relative;z-index:125;white-space:nowrap}
 /* team */
 .people{border-top:2px solid var(--ink)}
 .person{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:10px 56px;padding:28px 0;border-bottom:1px solid var(--rule)}
@@ -274,6 +278,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
       <a class="nav-cta" href="/buildpark/submit">Submit an Opportunity</a>
     </nav>
     <button class="menu-btn" aria-expanded="false" aria-label="Open menu" aria-controls="drawer"><span></span><span></span><span></span></button>
+    <span class="bh" dir="rtl" lang="he">ב״ה</span>
   </div>
   <div class="drawer" id="drawer">
     <div class="contact" id="drawer-contact"></div>
@@ -320,30 +325,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
       <h2>About</h2>
       <p class="lead-p">BuildPark Capital is a private real estate investment firm that acquires, operates and repositions commercial property and invests in commercial real estate credit.</p>
       <p class="measure">The firm invests as a principal alongside its capital partners, with acquisitions made on an all-cash basis and decisions made directly by its principals. BuildPark also invests alongside experienced sponsors as a co-general partner.</p>
-    </div>
-  </section>
-
-  <section class="band white">
-    <div class="wrap">
-      <h2>How BuildPark Transacts</h2>
-      <div class="rows">
-        <div class="r"><h3>No financing contingencies</h3><p>BuildPark acquires on an all-cash basis, so a seller's closing does not depend on a lender's approval. Proof of funds is available on request.</p></div>
-        <div class="r"><h3>Direct access to decision-makers</h3><p>Every opportunity is reviewed by the principals who approve it. The firm's principals provide initial feedback within 24 hours of receiving a complete submission.</p></div>
-        <div class="r"><h3>Respect for brokerage relationships</h3><p>BuildPark values and protects its brokerage relationships. The firm honors agreed-upon commissions, provides written commission agreements upon request and does not circumvent introducing brokers.</p></div>
-        <div class="r"><h3>Accommodation of seller objectives</h3><p>BuildPark acquires properties in their existing condition and accommodates seller timelines. The firm can structure transactions to address a seller's financial, tax and operational objectives.</p></div>
-        <div class="r"><h3>Confidentiality</h3><p>Submissions, seller information and negotiations are handled with discretion.</p></div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band dark on-dark">
-    <div class="wrap">
-      <h2>Investment Activity</h2>
-      <div class="three">
-        <div><h3>Commercial Real Estate</h3><p>Office, retail, industrial, multifamily, mixed-use, affordable housing and hospitality properties, ranging from stabilized assets with upside to properties requiring leasing, capital investment or repositioning.</p><a class="arrow-link" href="/buildpark/strategy">Strategy</a></div>
-        <div><h3>Real Estate Credit</h3><p>Performing, sub-performing and non-performing commercial mortgage loans, acquired individually or as portfolios.</p><a class="arrow-link" href="/buildpark/acquisition-criteria">Criteria</a></div>
-        <div><h3>Co-GP Investments</h3><p>General partner equity for experienced sponsors executing well-defined business plans.</p><a class="arrow-link" href="/buildpark/co-gp">Co-GP</a></div>
-      </div>
+      <a class="arrow-link" href="/buildpark/strategy">Strategy</a>
     </div>
   </section>
 
@@ -354,13 +336,6 @@ html.rv-on .rv.in{opacity:1;transform:none}
       <p class="he-src">Talmud, Bava Metzia 42a</p>
       <p class="measure">Consistent with this principle, BuildPark maintains a private approach to its investment activities. Information regarding the firm's investments and the prior transaction experience of its principals is available to qualified parties upon request.</p>
       <a class="arrow-link" href="/buildpark/submit">Request Information</a>
-    </div>
-  </section>
-
-  <section class="band closing">
-    <div class="wrap">
-      <p>BuildPark considers preliminary information sufficient to begin a conversation. A formal offering memorandum is not required.</p>
-      <a class="btn btn-dark" href="/buildpark/submit">Submit an Opportunity</a>
     </div>
   </section>
 </div>
