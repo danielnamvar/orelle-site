@@ -38,6 +38,7 @@
 @font-face{font-family:'Montserrat';font-weight:600;font-display:swap;src:url(/buildpark/fonts/montserrat-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:400;font-display:swap;src:url(/buildpark/fonts/source-sans-3-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Source Sans 3';font-weight:600;font-display:swap;src:url(/buildpark/fonts/source-sans-3-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Frank Ruhl Libre';font-weight:400;font-display:swap;src:url(/buildpark/fonts/frank-ruhl-libre-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+FB1D-FB4F}
 @font-face{font-family:'Frank Ruhl Libre';font-weight:500;font-display:swap;src:url(/buildpark/fonts/frank-ruhl-libre-hebrew-500-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+FB1D-FB4F}
 
 :root{
@@ -72,11 +73,13 @@ nav.links a:hover,nav.links a[aria-current="page"]{border-bottom-color:var(--ste
 nav.links a.nav-cta{border:1px solid var(--steel);background:var(--steel);color:var(--ink);padding:14px 18px 14px 20px;font-weight:600}
 nav.links a.nav-cta:hover,nav.links a.nav-cta:focus-visible{background:#fff;border-color:#fff;color:var(--ink)}
 nav.links a.nav-cta[aria-current="page"]{border-color:#fff}
-.menu-btn{display:none;position:relative;z-index:125;margin-left:auto;margin-right:-8px;width:40px;height:40px;background:none;border:0;color:#fff;cursor:pointer;padding:8px}
-.menu-btn span{display:block;height:1.5px;background:currentColor;margin:6px 0;transition:transform .3s var(--ease),opacity .2s}
-.menu-btn[aria-expanded="true"] span:nth-child(1){transform:translateY(7.5px) rotate(45deg)}
-.menu-btn[aria-expanded="true"] span:nth-child(2){opacity:0}
-.menu-btn[aria-expanded="true"] span:nth-child(3){transform:translateY(-7.5px) rotate(-45deg)}
+.menu-btn{display:none;position:relative;z-index:125;margin-left:auto;align-items:center;min-height:40px;background:none;border:0;color:#fff;cursor:pointer;padding:0}
+.bars{position:relative;display:block;width:24px;height:16px}
+.bars span{position:absolute;left:0;width:100%;height:1.5px;background:currentColor;transition:transform .3s var(--ease),opacity .2s,top .3s var(--ease)}
+.bars span:nth-child(1){top:0}.bars span:nth-child(2){top:7.25px}.bars span:nth-child(3){top:14.5px}
+.menu-btn[aria-expanded="true"] .bars span:nth-child(1){top:7.25px;transform:rotate(45deg)}
+.menu-btn[aria-expanded="true"] .bars span:nth-child(2){opacity:0}
+.menu-btn[aria-expanded="true"] .bars span:nth-child(3){top:7.25px;transform:rotate(-45deg)}
 .drawer{position:fixed;left:0;right:0;top:var(--navh);bottom:0;z-index:115;background:var(--ink);border-top:1px solid rgba(255,255,255,.12);padding:28px var(--pad) 40px;overflow-y:auto;overscroll-behavior:contain;transform:translateX(100%);visibility:hidden;transition:transform .38s var(--ease),visibility 0s linear .38s}
 .drawer.open{transform:none;visibility:visible;transition:transform .38s var(--ease),visibility 0s}
 .drawer nav>a{display:block;font:500 1.375rem/1.2 var(--head);color:#fff;text-decoration:none;padding:16px 0;border-bottom:1px solid rgba(255,255,255,.12);opacity:0;transform:translateX(16px);transition:opacity .35s,transform .35s var(--ease)}
@@ -84,9 +87,9 @@ nav.links a.nav-cta[aria-current="page"]{border-color:#fff}
 .drawer .contact{font:500 .8125rem/1.6 var(--label);letter-spacing:.06em;color:var(--steel);margin-bottom:8px}
 .drawer .contact a{color:var(--steel);text-decoration:none;display:block}
 .drawer .btns{margin-top:28px}
-@media (min-width:960px) and (max-width:1099.98px){nav.links{gap:18px}nav.links a{font-size:.6875rem;letter-spacing:.09em}nav.links a.nav-cta{padding:12px 12px 12px 14px}.bh{margin-left:18px}}
+@media (min-width:960px) and (max-width:1099.98px){nav.links{gap:18px}nav.links a{font-size:.6875rem;letter-spacing:.09em}nav.links a.nav-cta{padding:12px 12px 12px 14px}}
 @media (min-width:1100px) and (max-width:1279.98px){nav.links{gap:24px}nav.links a{font-size:.75rem;letter-spacing:.1em}}
-@media (max-width:959.98px){nav.links{display:none}.menu-btn{display:block;margin-right:0}.bh{margin-left:16px}:root{--navh:68px}.logo{height:21px}}
+@media (max-width:959.98px){nav.links{display:none}.menu-btn{display:inline-flex}:root{--navh:68px}.logo{height:21px}}
 @media (min-width:960px){.drawer{display:none}}
 
 /* ---------- Buttons ---------- */
@@ -135,7 +138,7 @@ html.boot-seq #p-home .hero h1,html.boot-seq #p-home .hero .lead{animation:up .9
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(1){animation:up .7s var(--ease) .85s both}
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(2){animation:up .7s var(--ease) .97s both}
 html.boot-seq nav.links>*,html.boot-seq .menu-btn{animation:fade .6s var(--ease) both}
-html.boot-seq nav.links>:nth-child(1){animation-delay:1.25s}html.boot-seq nav.links>:nth-child(2){animation-delay:1.32s}html.boot-seq nav.links>:nth-child(3){animation-delay:1.39s}html.boot-seq nav.links>:nth-child(4){animation-delay:1.46s}html.boot-seq nav.links>:nth-child(5){animation-delay:1.53s}html.boot-seq .menu-btn,html.boot-seq header.site .bh{animation-delay:1.25s}html.boot-seq header.site .bh{animation:fade .6s var(--ease) 1.6s both}
+html.boot-seq nav.links>:nth-child(1){animation-delay:1.25s}html.boot-seq nav.links>:nth-child(2){animation-delay:1.32s}html.boot-seq nav.links>:nth-child(3){animation-delay:1.39s}html.boot-seq nav.links>:nth-child(4){animation-delay:1.46s}html.boot-seq nav.links>:nth-child(5){animation-delay:1.53s}html.boot-seq .menu-btn{animation-delay:1.25s}html.boot-seq nav.links>:nth-child(6){animation-delay:1.6s}
 html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 
 /* ---------- Metrics ---------- */
@@ -200,10 +203,11 @@ html.boot-seq #p-home .cue{animation:fade .8s var(--ease) 1.8s both}
 .sec-h{font-size:clamp(1.5rem,2.4vw,2rem);margin-bottom:22px}
 .sec-h2{margin-top:clamp(56px,7vw,88px)}
 .sec-cta{margin:34px 0 0}
-.bh{font:500 1.0625rem/1 'Frank Ruhl Libre',serif;color:#fff;margin-left:28px;position:relative;z-index:125;white-space:nowrap}
+.bh{font-family:'Frank Ruhl Libre',Georgia,serif;font-weight:400;font-size:.8125rem;line-height:1;color:#fff;letter-spacing:.02em;white-space:nowrap;user-select:none}
+.menu-btn .bh{margin-left:16px}
+.bh-desk{flex:0 0 auto}
 .next-dark{background:var(--ink-2);padding-top:0}.next-dark a{border-color:rgba(255,255,255,.6);color:#fff}.next-dark a:hover{background:#fff;color:var(--ink)}
 .btn-outline{background:transparent;border-color:var(--ink);color:var(--ink)}.btn-outline:hover{background:var(--ink);color:#fff}
-.jump{display:flex;flex-wrap:wrap;gap:14px;margin-top:30px}
 .sec-lead{font-size:1.1875rem;line-height:1.55;color:var(--ink);max-width:38em;margin-bottom:34px}
 #acquisitions,#co-gp{scroll-margin-top:calc(var(--navh) + 8px)}
 .cogp-sec{border-top:1px solid var(--rule);padding-top:clamp(56px,7vw,88px)}
@@ -216,6 +220,34 @@ nav.links .sub a{display:block;padding:12px 20px;border-bottom:0;font-size:.75re
 nav.links .sub a:hover{color:var(--steel)}
 .drawer .m-sub{padding:4px 0 10px 18px;border-bottom:1px solid rgba(255,255,255,.12)}
 .drawer .m-sub a{display:block;font:500 .8125rem/1 var(--label);letter-spacing:.12em;text-transform:uppercase;color:var(--steel);text-decoration:none;padding:12px 0}
+.cards-sec{padding:clamp(44px,5vw,64px) 0 0}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:32px}
+.card{position:relative;z-index:0;display:flex;flex-direction:column;text-align:left;font:inherit;color:inherit;background:#fff;border:1px solid var(--rule);box-shadow:0 1px 2px rgba(15,31,51,.05),0 6px 16px rgba(15,31,51,.08);padding:0 34px 32px;cursor:pointer;border-radius:0;transition:box-shadow .25s ease-out,transform .25s ease-out,border-color .25s}
+.card:hover,.card:focus-visible{z-index:1;border-color:var(--harbor);box-shadow:0 2px 4px rgba(15,31,51,.06),0 12px 28px rgba(15,31,51,.13);transform:translateY(-3px);outline:none}
+.c-head{display:flex;flex-direction:column;justify-content:flex-end;gap:6px;min-height:128px;margin:0 -34px;padding:26px 34px 22px;border-bottom:1px solid var(--rule)}
+.c-title{font:500 1.75rem/1.1 var(--head);color:var(--ink)}
+.c-sub{font-size:.9375rem;line-height:1.4;color:var(--grey)}
+.c-list{list-style:none;margin:0;padding:26px 0 0;display:grid;grid-auto-rows:minmax(92px,auto);align-content:start}
+.c-row{font-size:1.0625rem;line-height:1.45;color:var(--ink);padding-bottom:12px}
+.c-row b{display:block;font:600 .6875rem/1.4 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--grey);margin-bottom:4px}
+.c-more{margin-top:auto;padding-top:22px;font:600 .8125rem/1 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--harbor);display:inline-flex;align-items:center;gap:10px}
+.c-more::after{content:"";width:22px;height:1px;background:currentColor;transition:width .2s}
+.card:hover .c-more::after{width:34px}
+@media (max-width:1023.98px){.cards{grid-template-columns:1fr;gap:20px}.c-head{min-height:0}.c-list{grid-auto-rows:auto}.card{padding:0 24px 24px}.c-head{margin:0 -24px;padding:22px 24px 18px}}
+.approach{padding-top:clamp(64px,8vw,104px)}
+.modal{position:fixed;inset:0;z-index:200}
+.modal[hidden]{display:none}
+.modal-bg{position:absolute;inset:0;background:rgba(15,31,51,.72);animation:fade .25s ease both}
+.modal-panel{position:relative;background:#fff;max-width:900px;width:calc(100% - 32px);max-height:88vh;overflow-y:auto;overscroll-behavior:contain;margin:6vh auto;padding:56px 60px 52px;box-shadow:0 8px 30px rgba(0,0,0,.25);animation:up .3s var(--ease) both}
+.modal-x{position:absolute;top:12px;right:16px;background:none;border:0;font-size:34px;line-height:1;color:var(--grey-2);cursor:pointer;padding:6px 10px}
+.modal-x:hover{color:var(--harbor)}
+.m-kicker{font:600 .75rem/1.4 var(--label);letter-spacing:.14em;text-transform:uppercase;color:var(--harbor);margin:0 0 10px}
+.m-title{font-size:clamp(2rem,3.4vw,2.75rem);margin:0 0 8px}
+.m-sub{color:var(--grey);margin:0 0 28px}
+.m-rows .r{grid-template-columns:minmax(170px,1fr) 2.6fr;padding:20px 0}
+.m-rows .r h3{font-size:1.25rem}
+.m-cta{margin-top:30px}
+@media (max-width:959.98px){.modal-panel{padding:44px 22px 30px;max-height:94vh;margin:3vh auto;width:calc(100% - 20px)}.m-rows .r{grid-template-columns:1fr;gap:4px;padding:16px 0}}
 /* team */
 .people{border-top:2px solid var(--ink)}
 .person{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:10px 56px;padding:28px 0;border-bottom:1px solid var(--rule)}
@@ -288,13 +320,13 @@ html.rv-on .rv.in{opacity:1;transform:none}
     <a class="brand" href="/buildpark/" aria-label="BuildPark Capital, home"><span class="logo"></span></a>
     <nav class="links" aria-label="Main">
       <a href="/buildpark/strategy">Strategy</a>
-      <div class="dd"><a href="/buildpark/investment-criteria" aria-haspopup="true">Investment Criteria</a><div class="sub"><a href="/buildpark/investment-criteria/acquisitions">Acquisitions</a><a href="/buildpark/investment-criteria/co-gp">Co-GP</a></div></div>
+      <div class="dd"><a href="/buildpark/investment-criteria" aria-haspopup="true">Investment Criteria</a><div class="sub"><a href="/buildpark/investment-criteria/property">Property</a><a href="/buildpark/investment-criteria/notes">Notes &amp; Credit</a><a href="/buildpark/investment-criteria/co-gp">Co-GP Investments</a></div></div>
       <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
       <a class="nav-cta" href="/buildpark/submit">Submit an Opportunity</a>
+      <span class="bh bh-desk" dir="rtl" lang="he" aria-hidden="true">ב״ה</span>
     </nav>
-    <button class="menu-btn" aria-expanded="false" aria-label="Open menu" aria-controls="drawer"><span></span><span></span><span></span></button>
-    <span class="bh" dir="rtl" lang="he">ב״ה</span>
+    <button class="menu-btn" aria-expanded="false" aria-label="Open menu" aria-controls="drawer"><span class="bars" aria-hidden="true"><span></span><span></span><span></span></span><span class="bh" dir="rtl" lang="he" aria-hidden="true">ב״ה</span></button>
   </div>
   <div class="drawer" id="drawer">
     <div class="contact" id="drawer-contact"></div>
@@ -302,7 +334,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
       <a href="/buildpark/">Home</a>
       <a href="/buildpark/strategy">Strategy</a>
       <a href="/buildpark/investment-criteria">Investment Criteria</a>
-      <div class="m-sub"><a href="/buildpark/investment-criteria/acquisitions">Acquisitions</a><a href="/buildpark/investment-criteria/co-gp">Co-GP</a></div>
+      <div class="m-sub"><a href="/buildpark/investment-criteria/property">Property</a><a href="/buildpark/investment-criteria/notes">Notes &amp; Credit</a><a href="/buildpark/investment-criteria/co-gp">Co-GP Investments</a></div>
       <a href="/buildpark/case-studies">Case Studies</a>
       <a href="/buildpark/team">Team</a>
     </nav>
@@ -349,6 +381,8 @@ html.rv-on .rv.in{opacity:1;transform:none}
 
 
 </main>
+
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="m-t" hidden><div class="modal-bg" data-close></div><div class="modal-panel"><button type="button" class="modal-x" data-close aria-label="Close">&times;</button><div id="m-body"></div></div></div>
 
 <footer class="site">
   <div class="wrap">
@@ -424,7 +458,7 @@ d.addEventListener('keydown',function(e){if(e.key==='Escape'&&drawer.classList.c
 /* router (clean paths, each route file holds only its own page; others fetched on demand) */
 var cache={};
 function norm(p){if(BASE&&p.indexOf(BASE)===0)p=p.slice(BASE.length);p=p.replace(/index\.html$/,'').replace(/\/+$/,'');return p||'/'}
-var SUBS={'/investment-criteria/acquisitions':'acquisitions','/investment-criteria/co-gp':'co-gp'};
+var SUBS={'/investment-criteria/property':'property','/investment-criteria/notes':'notes','/investment-criteria/co-gp':'co-gp'};
 function baseOf(r){return SUBS[r]?'/investment-criteria':r}
 function findPage(r){return d.querySelector('.page[data-route="'+baseOf(r)+'"]')}
 function show(r,push){
@@ -441,7 +475,7 @@ function show(r,push){
   d.title=pg.getAttribute('data-title');
   var can=d.querySelector('link[rel=canonical]');if(can)can.href='https://buildpark.com'+(r==='/'?'/':r);
   if(push)history.pushState({r:r},'',BASE+(r==='/'?'/':r));
-  if(SUBS[r]){var el=d.getElementById(SUBS[r]);if(el)setTimeout(function(){el.scrollIntoView({behavior:push?'smooth':'instant',block:'start'})},push?30:0)}else window.scrollTo({top:0,behavior:'instant'});
+  window.scrollTo({top:0,behavior:'instant'});if(SUBS[r])openCard(SUBS[r],null);else if(modal&&!modal.hidden)closeCard(true);
   var as=d.querySelectorAll('header.site a, footer.site a');for(var i=0;i<as.length;i++){var h=as[i].getAttribute('href');if(h&&h.charAt(0)==='/'){if(norm(h)!=='/'&&(norm(h)===r||(norm(h)===baseOf(r)&&!as[i].closest('.sub,.m-sub'))))as[i].setAttribute('aria-current','page');else as[i].removeAttribute('aria-current')}}
   if(r==='/')startHero();
   reveal(pg);onScroll();
@@ -452,10 +486,10 @@ function wire(scope){
     if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey||this.target)return;
     var r=norm(this.getAttribute('href'));e.preventDefault();
     if(curPage()&&curPage().getAttribute('data-route')===r&&!drawer.classList.contains('open')){window.scrollTo({top:0,behavior:'smooth'});return}
-    if(curPage()&&curPage().getAttribute('data-route')===baseOf(r)&&SUBS[r]){if(drawer.classList.contains('open'))setMenu(false);history.replaceState(null,'',BASE+r);d.getElementById(SUBS[r]).scrollIntoView({behavior:'smooth',block:'start'});return}
+    if(curPage()&&curPage().getAttribute('data-route')===baseOf(r)&&SUBS[r]){if(drawer.classList.contains('open'))setMenu(false);if(d.activeElement&&d.activeElement.blur)d.activeElement.blur();history.pushState(null,'',BASE+r);openCard(SUBS[r],null);return}
     show(r,true);
   })}
-  var jb=scope.querySelectorAll('[data-jump]');for(var j=0;j<jb.length;j++)jb[j].addEventListener('click',function(){var id=this.getAttribute('data-jump'),el=d.getElementById(id);if(el){history.replaceState(null,'',BASE+'/investment-criteria/'+id);el.scrollIntoView({behavior:'smooth',block:'start'})}});
+  var cards=scope.querySelectorAll('[data-card]');for(var j=0;j<cards.length;j++)cards[j].addEventListener('click',function(){var id=this.getAttribute('data-card');history.pushState(null,'',BASE+'/investment-criteria/'+id);openCard(id,this)});
   var cue=scope.querySelector('.cue');if(cue)cue.addEventListener('click',function(){var m=d.getElementById('metrics');if(m)m.scrollIntoView({behavior:'smooth',block:'start'})});
 }
 wire(d);
@@ -475,12 +509,30 @@ function startHero(){
   vids[0].addEventListener('loadedmetadata',function(){play(0)},{once:true});
 }
 
+/* card modal */
+var modal=d.getElementById('modal'),mBody=d.getElementById('m-body'),opener=null,mSaved=0;
+function openCard(id,from){
+  var t=d.getElementById('m-'+id);if(!t||!modal)return;
+  opener=from||d.querySelector('[data-card="'+id+'"]');
+  mBody.innerHTML='';mBody.appendChild(t.content.cloneNode(true));var h=mBody.querySelector('.m-title');if(h)h.id='m-t';
+  wire(mBody);
+  if(modal.hidden){mSaved=window.scrollY;d.body.style.cssText='position:fixed;top:-'+mSaved+'px;left:0;right:0;width:100%'}
+  modal.hidden=false;modal.querySelector('.modal-panel').scrollTop=0;modal.querySelector('.modal-x').focus({preventScroll:true});
+}
+function closeCard(silent){
+  if(!modal||modal.hidden)return;modal.hidden=true;
+  if(d.body.style.position==='fixed'){d.body.style.cssText='';window.scrollTo({top:mSaved,behavior:'instant'})}
+  if(!silent){if(SUBS[norm(location.pathname)])history.pushState(null,'',BASE+'/investment-criteria');if(opener)opener.focus({preventScroll:true})}
+}
+if(modal){modal.addEventListener('click',function(e){if(e.target.closest('[data-close]'))closeCard()});
+  d.addEventListener('keydown',function(e){if(e.key==='Escape'&&!modal.hidden)closeCard()})}
+
 /* reveal */
 var io=('IntersectionObserver' in window)?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'}):null;
 function reveal(pg){
   if(!io||(window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches))return;
   html.classList.add('rv-on');
-  var els=pg.querySelectorAll('.band .wrap>*, .rows>.r, .people>.person, .three>div');
+  var els=pg.querySelectorAll('.band .wrap>*, .rows>.r, .people>.person, .cards>.card');
   for(var i=0;i<els.length;i++){if(!els[i].classList.contains('in')){els[i].classList.add('rv');io.observe(els[i])}}
 }
 
