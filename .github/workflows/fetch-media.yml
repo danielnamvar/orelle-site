@@ -9,14 +9,16 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - name: Download Pexels clips (Pexels license)
+      - name: Download Pexels clips (Pexels license) and trim to 14s
         run: |
-          mkdir -p _incoming
-          curl -fsSL -A "Mozilla/5.0" -o _incoming/industrial.mp4 https://videos.pexels.com/video-files/31319208/13369861_1920_1080_60fps.mp4
-          curl -fsSL -A "Mozilla/5.0" -o _incoming/medical.mp4 https://videos.pexels.com/video-files/32521679/13868703_1920_1080_24fps.mp4
-          curl -fsSL -A "Mozilla/5.0" -o _incoming/apartments.mp4 https://videos.pexels.com/video-files/33350039/14200444_1920_1080_60fps.mp4
-          ls -la _incoming
+          sudo apt-get -qq update && sudo apt-get -qq install -y ffmpeg >/dev/null
+          mkdir -p _incoming && cd _incoming
+          curl -fsSL -A "Mozilla/5.0" -o w.mp4 https://videos.pexels.com/video-files/35570661/15072325_1920_1080_25fps.mp4
+          curl -fsSL -A "Mozilla/5.0" -o h.mp4 https://videos.pexels.com/video-files/39973334/17060264_1920_1080_60fps.mp4
+          ffmpeg -v error -y -i w.mp4 -t 14 -an -c:v libx264 -preset veryfast -crf 18 warehouses.mp4
+          ffmpeg -v error -y -i h.mp4 -t 14 -an -r 30 -c:v libx264 -preset veryfast -crf 18 hospital.mp4
+          rm w.mp4 h.mp4; ls -la
       - name: Commit
         run: |
           git config user.name "Claude"; git config user.email "noreply@anthropic.com"
-          git add _incoming; git commit -m "Temporary: raw Pexels clips for BuildPark" && git push
+          git add _incoming; git commit -m "Temporary: raw Pexels clips for BuildPark (round 2)" && git push
