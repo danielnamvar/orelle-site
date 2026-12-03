@@ -123,10 +123,8 @@ main{display:block}
 .hero .media video.show{opacity:1}
 .hero .media::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(30,31,33,.86) 0%,rgba(30,31,33,.7) 45%,rgba(30,31,33,.22) 72%,rgba(30,31,33,0) 90%),linear-gradient(0deg,rgba(30,31,33,.5) 0%,rgba(30,31,33,0) 42%),linear-gradient(180deg,rgba(30,31,33,.45) 0%,rgba(30,31,33,0) 18%)}
 .hero .content{position:relative;z-index:1;max-width:var(--max);margin:0 auto;padding:calc(var(--navh) + 40px) var(--pad) clamp(40px,7vh,72px);min-height:max(var(--vph,100svh),min(78vw,820px),560px);display:flex;flex-direction:column;justify-content:flex-end}
-.hero-intro{max-width:880px;margin-bottom:22px;font-family:var(--head);color:rgba(255,255,255,.92);font-size:clamp(1.3125rem,1.9vw,1.625rem);line-height:1.4;text-shadow:0 1px 12px rgba(30,31,33,.5)}
-.hero-intro h1{display:inline;color:#fff;font-size:clamp(2rem,3.7vw,3.25rem);line-height:1.12;font-weight:500}
-.hero-intro .rest{display:inline}
-.hero .lead{text-shadow:0 1px 12px rgba(30,31,33,.5);font-family:var(--head);font-weight:400;font-size:clamp(1.3125rem,1.9vw,1.625rem);line-height:1.45;max-width:28em;color:rgba(255,255,255,.92);margin-bottom:34px}
+.hero h1{color:#fff;font-size:clamp(2.5rem,4.9vw,4.25rem);line-height:1.06;max-width:none;margin-bottom:24px;text-shadow:0 1px 16px rgba(30,31,33,.35)}
+.hero .lead{text-shadow:0 1px 12px rgba(30,31,33,.5);font-family:var(--head);font-weight:400;font-size:clamp(1.3125rem,1.9vw,1.625rem);line-height:1.45;max-width:34em;color:rgba(255,255,255,.92);margin-bottom:34px}
 .hero .row{display:flex;justify-content:space-between;align-items:center;gap:24px}
 .cue{display:flex;align-items:center;gap:14px;color:#fff;background:none;border:0;cursor:pointer;padding:0;height:48px;transition:opacity .4s}
 .cue .lbl{font:600 9px/1 var(--label);letter-spacing:.3em;text-transform:uppercase}
@@ -140,7 +138,7 @@ main{display:block}
 @keyframes up{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:none}}
 @keyframes fade{from{opacity:0}to{opacity:1}}
 html.boot-seq header.site .brand{animation:fade .8s var(--ease) .1s both}
-html.boot-seq #p-home .hero .hero-intro,html.boot-seq #p-home .hero .lead{animation:up .9s var(--ease) .35s both}
+html.boot-seq #p-home .hero h1,html.boot-seq #p-home .hero .lead{animation:up .9s var(--ease) .35s both}
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(1){animation:up .7s var(--ease) .85s both}
 html.boot-seq #p-home .hero .btn-row .btn:nth-child(2){animation:up .7s var(--ease) .97s both}
 html.boot-seq nav.links>*,html.boot-seq .menu-btn{animation:fade .6s var(--ease) both}
@@ -308,7 +306,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
 /* ---------- Mobile ---------- */
 @media (max-width:959.98px){
   .hero .media::after{background:linear-gradient(0deg,rgba(30,31,33,.9) 0%,rgba(30,31,33,.72) 55%,rgba(30,31,33,.45) 100%)}
-  .hero-intro{font-size:1.1875rem}.hero .lead{font-size:1.125rem}
+  .hero h1{font-size:2.375rem}.br-d{display:none}.hero .lead{font-size:1.125rem}
   .hero .row{align-items:flex-end}
   .cue .lbl{display:none}
   .btn-row{flex-direction:column;width:fit-content;align-items:stretch}
@@ -355,8 +353,8 @@ html.rv-on .rv.in{opacity:1;transform:none}
   <section class="hero">
     <div class="media" id="hero-media"><div class="ph" style="background-image:url(/buildpark/assets/hero.jpg)"></div></div>
     <div class="content">
-      <div class="hero-intro"><h1>BuildPark Holdings (&ldquo;BuildPark&rdquo;) is a Los&nbsp;Angeles&ndash;based commercial real estate investment firm</h1> <span class="rest">focused on the acquisition, operation and repositioning of commercial property and underperforming real estate credit. On a selective basis, BuildPark also invests as a co-general partner alongside like-minded sponsors.</span></div>
-      <p class="lead">Efficient underwriting, expedited decisions, flexible terms and committed capital give BuildPark&rsquo;s counterparties certainty of execution, making the firm a trusted buyer for financial institutions and property owners.</p>
+      <h1>Disciplined and Decisive Capital <br class="br-d">for Commercial Real&nbsp;Estate</h1>
+      <p class="lead">BuildPark Holdings (&ldquo;BuildPark&rdquo;) is a Los&nbsp;Angeles&ndash;based commercial real estate investment firm focused on the acquisition, operation and repositioning of commercial property and underperforming real estate credit. On a selective basis, BuildPark also invests as a co-general partner alongside like-minded sponsors. Expedited decisions, flexible terms and committed capital have made the firm a trusted buyer for financial institutions and property owners.</p>
       <div class="row">
         <div class="btn-row">
           <a class="btn btn-ghost" href="/buildpark/strategy">Explore Strategy</a>
