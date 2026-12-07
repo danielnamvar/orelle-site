@@ -11,15 +11,15 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BuildPark Holdings">
 <meta property="og:title" content="BuildPark Holdings | Los Angeles Commercial Real Estate Investment Firm">
-<meta property="og:description" content="All-cash acquisitions of commercial property and real estate credit. Up to $100M per transaction, closings in as few as 10 days.">
+<meta property="og:description" content="All-cash acquisitions of commercial property and real estate credit. Up to $60M per transaction, closings in as few as 10 days.">
 <meta property="og:image" content="https://buildpark.com/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="/buildpark/favicon.ico" sizes="any">
 <link rel="icon" href="/buildpark/assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="/buildpark/assets/apple-touch-icon.png">
 <link rel="preload" href="/buildpark/fonts/eb-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/buildpark/fonts/montserrat-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="/buildpark/fonts/source-sans-3-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/buildpark/fonts/source-serif-4-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/buildpark/fonts/source-serif-4-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <script>
 /* Pre-paint: viewport height, and the home intro (added here so a script failure can never hide the page) */
 (function(){
@@ -35,10 +35,8 @@
 @font-face{font-family:'EB Garamond';font-weight:400;font-display:swap;src:url(/buildpark/fonts/eb-garamond-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'EB Garamond';font-weight:500;font-display:swap;src:url(/buildpark/fonts/eb-garamond-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'EB Garamond';font-weight:600;font-display:swap;src:url(/buildpark/fonts/eb-garamond-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-weight:500;font-display:swap;src:url(/buildpark/fonts/montserrat-latin-500-normal.woff2) format('woff2')}
-@font-face{font-family:'Montserrat';font-weight:600;font-display:swap;src:url(/buildpark/fonts/montserrat-latin-600-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Sans 3';font-weight:400;font-display:swap;src:url(/buildpark/fonts/source-sans-3-latin-400-normal.woff2) format('woff2')}
-@font-face{font-family:'Source Sans 3';font-weight:600;font-display:swap;src:url(/buildpark/fonts/source-sans-3-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-weight:400;font-display:swap;src:url(/buildpark/fonts/source-serif-4-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Source Serif 4';font-weight:600;font-display:swap;src:url(/buildpark/fonts/source-serif-4-latin-600-normal.woff2) format('woff2')}
 @font-face{font-family:'Frank Ruhl Libre';font-weight:400;font-display:swap;src:url(/buildpark/fonts/frank-ruhl-libre-hebrew-400-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+FB1D-FB4F}
 @font-face{font-family:'Frank Ruhl Libre';font-weight:500;font-display:swap;src:url(/buildpark/fonts/frank-ruhl-libre-hebrew-500-normal.woff2) format('woff2');unicode-range:U+0590-05FF,U+FB1D-FB4F}
 
@@ -46,14 +44,14 @@
   --ink:#1E1F21;--ink-2:#2A2B2E;--steel:#C2A27A;--mark:#C2A27A;--harbor:#7A5F36;--harbor-2:#664F2C;
   --stone:#F2EFEA;--white:#FFFFFF;--rule:#DCD7CE;--rule-2:#CFC9BE;--text:#2E2F31;--grey:#6E7378;--grey-2:#9AA0A6;
   --head:'EB Garamond',Garamond,Georgia,'Times New Roman',serif;
-  --label:'Montserrat',system-ui,sans-serif;
-  --body:'Source Sans 3',system-ui,-apple-system,'Segoe UI',sans-serif;
+  --label:'Source Serif 4',Georgia,serif;
+  --body:'Source Serif 4',Georgia,'Times New Roman',serif;
   --pad:clamp(24px,5vw,72px);--max:1366px;--navh:84px;--ease:cubic-bezier(.22,.61,.36,1)
 }
 *,*::before,*::after{box-sizing:border-box}
 html,body{margin:0;overflow-x:hidden}
 html{-webkit-text-size-adjust:100%}
-body{font:400 1.0625rem/1.65 var(--body);color:var(--text);background:var(--stone);-webkit-font-smoothing:antialiased}
+body{font:400 1.03rem/1.7 var(--body);color:var(--text);background:var(--stone);-webkit-font-smoothing:antialiased}
 img{max-width:100%;height:auto;display:block}
 a{color:var(--harbor)}
 h1,h2,h3{font-family:var(--head);font-weight:500;line-height:1.08;letter-spacing:-.005em;margin:0;color:var(--ink)}
@@ -252,6 +250,7 @@ nav.links .sub a:hover{color:var(--steel)}
 .m-rows .r h3{font-size:1.25rem}
 .m-cta{margin-top:30px}
 @media (max-width:959.98px){.modal-panel{padding:44px 22px 30px;max-height:94vh;margin:3vh auto;width:calc(100% - 20px)}.m-rows .r{grid-template-columns:1fr;gap:4px;padding:16px 0}}
+.he-mail{margin:0;font-size:1.0625rem}.he-mail a{color:var(--steel);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:4px}
 /* team */
 .people{border-top:2px solid var(--ink)}
 .person{display:grid;grid-template-columns:minmax(220px,1fr) 2fr;gap:10px 56px;padding:28px 0;border-bottom:1px solid var(--rule)}
@@ -354,7 +353,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
 
   <section class="metrics" id="metrics" aria-label="Transaction capabilities">
     <div class="wrap">
-      <div class="metric"><div class="n">Up to $100M</div><div class="l">Per transaction</div></div>
+      <div class="metric"><div class="n">Up to $60M</div><div class="l">Per transaction; larger case by case</div></div>
       <div class="metric"><div class="n">10 Days</div><div class="l">Expedited closing capability</div></div>
       <div class="metric"><div class="n">24 Hours</div><div class="l">Initial response</div></div>
       <div class="metric"><div class="n">All Cash</div><div class="l">No financing contingencies</div></div>
@@ -363,8 +362,8 @@ html.rv-on .rv.in{opacity:1;transform:none}
   <section class="intro"><div class="wrap"><p>BuildPark invests where conventional capital is limited by an asset's performance, the complexity of the transaction or the seller's timing. Each investment is underwritten on its fundamentals: acquisition basis, market conditions, physical condition and a defined plan to improve performance.</p><p class="intro-2">The firm sets each holding period by the business plan and market conditions, not by a fixed fund life.</p></div></section>
   <section class="cards-sec"><div class="wrap">
     <div class="cards">
-      <article class="card" id="property"><div class="c-head"><h3 class="c-title">Property</h3><p class="c-sub">Direct acquisitions of commercial real estate</p></div><div class="rows c-rows"><div class="r"><h3>Asset Types</h3><p>Office, retail, industrial, multifamily, mixed-use, affordable housing and hospitality properties, and ground lease fee interests nationwide.</p></div><div class="r"><h3>Business Plan</h3><p>After closing, the firm carries out a property-specific plan covering capital improvements, leasing, operations and, where appropriate, a change of use.</p></div><div class="r"><h3>Situations</h3><p>Value-add acquisitions, vacancy and lease rollover, deferred maintenance, loan maturities and recapitalizations, bankruptcy and receivership sales, partnership dissolutions and estate sales, and time-sensitive dispositions.</p></div><div class="r"><h3>Transaction Size</h3><p>Up to $100 million per transaction.</p></div><div class="r"><h3>Markets</h3><p>Arizona, California, Colorado, Nevada, Oregon, Texas, Utah and Washington.</p></div><div class="r"><h3>Closing</h3><p>As few as 10 days, subject to title and diligence.</p></div><div class="r"><h3>Capital</h3><p>All-cash, with no financing contingencies. Proof of funds is available on request.</p></div><div class="r"><h3>Structure</h3><p>Conventional acquisitions, sale-leasebacks, seller participation and phased closings.</p></div></div></article>
-      <article class="card" id="notes"><div class="c-head"><h3 class="c-title">Notes &amp; Credit</h3><p class="c-sub">Commercial mortgage loans and real estate credit</p></div><div class="rows c-rows"><div class="r"><h3>Performance</h3><p>Performing, sub-performing and non-performing commercial mortgage loans.</p></div><div class="r"><h3>Position</h3><p>First- and junior-lien positions, and real estate&#8209;owned (REO) assets.</p></div><div class="r"><h3>Format</h3><p>Individual loans and portfolios.</p></div><div class="r"><h3>Evaluation</h3><p>Each loan is evaluated on its collateral, its purchase price and the realistic paths to resolution.</p></div><div class="r"><h3>Resolution</h3><p>Where a loan is in default, the firm can pursue a negotiated resolution with the borrower, a restructuring or ownership of the underlying property, as the situation warrants.</p></div><div class="r"><h3>Capital</h3><p>All-cash, with no financing contingencies.</p></div></div></article>
+      <article class="card" id="property"><div class="c-head"><h3 class="c-title">Property</h3><p class="c-sub">Direct acquisitions of commercial real estate</p></div><div class="rows c-rows"><div class="r"><h3>Asset Types</h3><p>Office, retail, industrial, multifamily, mixed-use, affordable housing and hospitality properties, and ground lease fee interests nationwide.</p></div><div class="r"><h3>Business Plan</h3><p>After closing, the firm carries out a property-specific plan covering capital improvements, leasing, operations and, where appropriate, a change of use.</p></div><div class="r"><h3>Situations</h3><p>Value-add acquisitions, vacancy and lease rollover, deferred maintenance, loan maturities and recapitalizations, bankruptcy and receivership sales, partnership dissolutions and estate sales, and time-sensitive dispositions.</p></div><div class="r"><h3>Transaction Size</h3><p>Up to $60 million per transaction, with the ability to execute larger transactions on a case-by-case basis.</p></div><div class="r"><h3>Markets</h3><p>All major metropolitan areas with direct flights from LAX, within about a one-hour drive of the arrival airport, as a general guideline.</p></div><div class="r"><h3>Closing</h3><p>As few as 10 days, subject to title and diligence.</p></div><div class="r"><h3>Capital</h3><p>All-cash, with no financing contingencies. Proof of funds is available on request.</p></div><div class="r"><h3>Structure</h3><p>Conventional acquisitions, sale-leasebacks, seller participation and phased closings.</p></div></div></article>
+      <article class="card" id="notes"><div class="c-head"><h3 class="c-title">Notes &amp; Credit</h3><p class="c-sub">Commercial mortgage loans and real estate credit</p></div><div class="rows c-rows"><div class="r"><h3>Performance</h3><p>Performing, sub-performing and non-performing commercial mortgage loans.</p></div><div class="r"><h3>Position</h3><p>First- and junior-lien positions, and real estate&#8209;owned (REO) assets.</p></div><div class="r"><h3>Format</h3><p>Individual loans and portfolios.</p></div><div class="r"><h3>Evaluation</h3><p>Each loan is evaluated on its collateral, its purchase price and the realistic paths to resolution.</p></div><div class="r"><h3>Resolution</h3><p>Where a loan is in default, the firm can pursue a negotiated resolution with the borrower, a restructuring or ownership of the underlying property, as the situation warrants.</p></div><div class="r"><h3>Collateral Types</h3><p>Office, retail, industrial, multifamily, mixed-use, affordable housing and hospitality properties, and ground lease fee interests.</p></div><div class="r"><h3>Situations</h3><p>Value-add opportunities, vacancy and lease rollover, deferred maintenance, loan maturities and recapitalizations, bankruptcy and receivership sales, partnership dissolutions and estate sales, and time-sensitive dispositions.</p></div><div class="r"><h3>Transaction Size</h3><p>Up to $60 million per transaction, with the ability to execute larger transactions on a case-by-case basis.</p></div><div class="r"><h3>Markets</h3><p>All major metropolitan areas with direct flights from LAX, within about a one-hour drive of the arrival airport, as a general guideline.</p></div><div class="r"><h3>Closing</h3><p>As few as 10 days, subject to diligence.</p></div><div class="r"><h3>Capital</h3><p>All-cash, with no financing contingencies. Proof of funds is available on request.</p></div><div class="r"><h3>Structure</h3><p>Individual note purchases, portfolio acquisitions, discounted payoffs and structured resolutions.</p></div></div></article>
       <article class="card" id="co-gp"><div class="c-head"><h3 class="c-title">Co-GP Investments</h3><p class="c-sub">General partner equity alongside experienced sponsors</p></div><div class="rows c-rows"><div class="r"><h3>Role</h3><p>BuildPark invests alongside experienced real estate sponsors at the general partner level, contributing a portion of the general partner&#8217;s equity commitment along with transaction support, while the sponsor retains operational leadership.</p></div><div class="r"><h3>What BuildPark Provides</h3><p>Capital toward the general partner commitment, prompt decisions by the firm&#8217;s principals, and experience in acquisitions, structuring and financing.</p></div><div class="r"><h3>What BuildPark Looks For</h3><p>Sponsors with an established track record in the relevant asset class and market, a clearly defined business plan, and meaningful capital of their own invested in the transaction.</p></div><div class="r"><h3>Structure</h3><p>Single transactions and ongoing partnerships.</p></div></div></article>
     </div>
   </div></section>
@@ -398,7 +397,7 @@ html.rv-on .rv.in{opacity:1;transform:none}
 <script>
 /* ================= DATA (edit here) ================= */
 var SITE={
-  EMAIL:'',            // e.g. 'acquisitions@buildpark.com' (shown in Direct Contact and the menu, and used for form fallback)
+  EMAIL:'daniel@buildpark.com',            // e.g. 'acquisitions@buildpark.com' (shown in Direct Contact and the menu, and used for form fallback)
   PHONE:'',            // e.g. '(310) 555-0100'
   FORM_ENDPOINT:'',    // e.g. a Formspree URL; turns the form into a real POST
   LINKEDIN:''          // BuildPark company page URL
