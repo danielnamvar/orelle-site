@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaar HaBitachon — Introduction · The Benefits of Trusting in Hashem</title>
+<meta name="description" content="Shaar HaBitachon, Introduction: the spiritual and material benefits of bitachon, and the ten advantages of the baal bitachon over the alchemist.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#07090d; --panel:#0e131b; --line:#1d2633; --text:#eef2f7; --muted:#9aa7b8;
+  --blue:#4d8dff; --blue2:#9cc0ff; --gold:#d9b25f;
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+.he{font-family:"Frank Ruhl Libre","Times New Roman",serif;direction:rtl;unicode-bidi:isolate}
+h1,h2,h3{font-family:"Cormorant Garamond",Georgia,serif;font-weight:600;letter-spacing:.2px;margin:0}
+a{color:var(--blue2)}
+
+/* ---------- top bar ---------- */
+.bar{position:sticky;top:0;z-index:20;display:flex;align-items:center;justify-content:space-between;gap:12px;
+  padding:12px 20px;background:rgba(7,9,13,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar .t{font-size:14px;color:var(--muted)}
+.bar .t b{color:var(--text);font-weight:600}
+.btn{appearance:none;border:1px solid var(--blue);background:var(--blue);color:#fff;font:600 14px Inter,sans-serif;
+  padding:9px 16px;border-radius:999px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.btn.ghost{background:transparent;color:var(--blue2);border-color:var(--line)}
+.btn:hover{filter:brightness(1.1)}
+
+/* ---------- reading mode ---------- */
+main{max-width:900px;margin:0 auto;padding:24px 20px 80px}
+.slide{padding:48px 0;border-bottom:1px solid var(--line)}
+.slide:last-child{border-bottom:0}
+.kicker{font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--blue2);margin-bottom:10px;font-weight:600}
+.slide h2{font-size:clamp(30px,4.4vw,44px);line-height:1.15;margin-bottom:18px}
+.slide h2 .he{display:block;font-size:.8em;color:var(--blue2);margin-bottom:4px}
+.lead{font-size:clamp(17px,2vw,20px);color:#d5dce6}
+.title-slide{text-align:center;padding:72px 0 60px}
+.title-slide .he-title{font-size:clamp(46px,8vw,84px);font-weight:700;line-height:1.1;color:#fff}
+.title-slide .he-sub{font-size:clamp(26px,4vw,40px);color:var(--blue2);margin-top:4px}
+.title-slide h1{font-size:clamp(30px,4.5vw,48px);margin-top:26px}
+.title-slide .src{color:var(--muted);margin-top:10px;font-size:15px}
+.rule{width:64px;height:2px;background:var(--blue);margin:26px auto}
+
+ol.pts{list-style:none;padding:0;margin:8px 0 0;counter-reset:p var(--start,0)}
+ol.pts li{counter-increment:p;position:relative;padding:14px 0 14px 56px;border-top:1px solid var(--line)}
+ol.pts li:first-child{border-top:0}
+ol.pts li::before{content:counter(p);position:absolute;left:0;top:13px;width:38px;height:38px;border-radius:50%;
+  border:1px solid var(--blue);color:var(--blue2);display:flex;align-items:center;justify-content:center;font:600 15px Inter,sans-serif}
+ol.pts b{color:#fff;font-weight:600}
+ol.pts span{color:#c3ccd8}
+
+table{width:100%;border-collapse:collapse;margin-top:6px;font-size:16px}
+th,td{text-align:left;vertical-align:top;padding:12px 12px;border-top:1px solid var(--line)}
+th{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:600;border-top:0}
+td.n{color:var(--blue2);font-weight:600;white-space:nowrap}
+td.a{color:#b8c2cf}
+td.b{color:#fff}
+th.b{color:var(--blue2)}
+
+.quote{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,3.6vw,40px);line-height:1.25;color:#fff;text-align:center;margin:28px 0 8px}
+.quote em{color:var(--gold);font-style:normal}
+.note{margin-top:22px;padding:14px 18px;border-left:2px solid var(--gold);background:var(--panel);color:#cfd6df;font-size:15px;border-radius:0 8px 8px 0}
+.note .he{font-size:1.15em}
+.qs li{padding-left:6px;margin:12px 0;font-size:18px}
+footer{max-width:900px;margin:0 auto;padding:0 20px 50px;color:var(--muted);font-size:13px}
+
+/* ---------- presentation mode ---------- */
+body.present{overflow:hidden}
+body.present .bar,body.present footer{display:none}
+body.present main{max-width:none;padding:0;margin:0}
+body.present .slide{position:fixed;inset:0;display:none;border:0;padding:5vh 7vw 9vh;overflow:auto;
+  flex-direction:column;justify-content:center;background:radial-gradient(ellipse at 50% 0%,#0f1a2c 0%,var(--bg) 65%)}
+body.present .slide.active{display:flex;animation:in .35s ease}
+@keyframes in{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+body.present .slide > *{max-width:1200px;width:100%;margin-left:auto;margin-right:auto}
+body.present .slide h2{font-size:clamp(36px,4.6vw,64px)}
+body.present .lead{font-size:clamp(20px,2.3vw,30px)}
+body.present ol.pts li{font-size:clamp(18px,1.9vw,27px);padding:1.4vh 0 1.4vh 64px}
+body.present ol.pts li::before{width:44px;height:44px;top:1.2vh}
+body.present table{font-size:clamp(16px,1.6vw,24px)}
+body.present .quote{font-size:clamp(32px,4.4vw,60px)}
+body.present .qs li{font-size:clamp(20px,2.1vw,30px)}
+body.present .note{font-size:clamp(16px,1.6vw,22px)}
+.pctl{display:none}
+body.present .pctl{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:30;align-items:center;justify-content:space-between;
+  padding:10px 18px;font:500 13px Inter,sans-serif;color:var(--muted);opacity:.35;transition:opacity .2s}
+body.present .pctl:hover{opacity:1}
+.pctl button{background:transparent;border:1px solid var(--line);color:var(--text);border-radius:8px;padding:6px 12px;cursor:pointer;font:500 13px Inter,sans-serif;margin-left:6px}
+.prog{display:none}
+body.present .prog{display:block;position:fixed;top:0;left:0;height:3px;background:var(--blue);z-index:31;transition:width .3s}
+
+@media (max-width:640px){
+  th,td{padding:9px 6px;font-size:14px}
+  ol.pts li{padding-left:48px}
+  .bar .t{display:none}
+}
+@media print{.bar,.pctl,.prog{display:none}.slide{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="t"><b>Shaar HaBitachon</b> · Introduction</div>
+  <div style="display:flex;gap:8px">
+    <button class="btn" id="startBtn" title="Present (P)">▶ Present</button>
+  </div>
+</div>
+
+<div class="prog" id="prog"></div>
+
+<main id="deck">
+
+  <!-- 1 -->
+  <section class="slide title-slide">
+    <div class="he he-title">שַׁעַר הַבִּטָּחוֹן</div>
+    <div class="he he-sub">הַקְדָּמָה</div>
+    <div class="rule"></div>
+    <h1>The Benefits of Trusting in Hashem</h1>
+    <div class="src">Chovos HaLevavos, Gate 4 · Rabbeinu Bachya ibn Pakuda</div>
+  </section>
+
+  <!-- 2 -->
+  <section class="slide">
+    <div class="kicker">Overview</div>
+    <h2>What the introduction teaches</h2>
+    <p class="lead">Before explaining <i>what</i> bitachon is, Rabbeinu Bachya shows us <i>why it is worth having</i>. He lays out three things:</p>
+    <ol class="pts">
+      <li><b>Spiritual benefits</b> <span>— how bitachon frees a person to serve Hashem.</span></li>
+      <li><b>Material benefits</b> <span>— how bitachon brings calm and security in this world.</span></li>
+      <li><b>The alchemist</b> <span>— ten ways a <span class="he">בַּעַל בִּטָּחוֹן</span> is better off than a man who can make gold at will.</span></li>
+    </ol>
+  </section>
+
+  <!-- 3 -->
+  <section class="slide">
+    <div class="kicker">Part I · Spiritual benefits (1–5)</div>
+    <h2><span class="he">תּוֹעֶלֶת בַּדָּת</span>Benefits for one's Avodas Hashem</h2>
+    <ol class="pts" style="--start:0">
+      <li><b>Peace of mind.</b> <span>He can give himself to Torah and mitzvos without being consumed by worldly worries.</span></li>
+      <li><b>Hashem's personal care.</b> <span>Whoever trusts in something other than Hashem is left in the hands of what he trusted — and his own wisdom, strength or money can fail him.</span></li>
+      <li><b>Independence from people.</b> <span>He does not feel dependent on others for his livelihood or success.</span></li>
+      <li><b>No need to flatter.</b> <span>He never has to compromise his principles to win someone's favor.</span></li>
+      <li><b>Moral courage.</b> <span>He can say the truth and rebuke wrongdoing without fearing how people will react.</span></li>
+    </ol>
+  </section>
+
+  <!-- 4 -->
+  <section class="slide">
+    <div class="kicker">Part I · Spiritual benefits (6–10)</div>
+    <h2><span class="he">תּוֹעֶלֶת בַּדָּת</span>Benefits for one's Avodas Hashem</h2>
+    <ol class="pts" style="--start:5">
+      <li><b>No chasing approval.</b> <span>He does not serve people just to earn praise or avoid criticism, and owes no one a debt of gratitude for his livelihood.</span></li>
+      <li><b>A clear mind.</b> <span>Free of worldly distractions, his heart and thoughts can focus on his spiritual purpose.</span></li>
+      <li><b>Generosity.</b> <span>If he is wealthy, he readily gives what he owes to Hashem and to others.</span></li>
+      <li><b>Contentment without wealth.</b> <span>If he lacks money, he sees it as a kindness — he is spared its burdens and distractions.</span></li>
+      <li><b>Wealth without worry.</b> <span>His needs are met without the constant anxiety of guarding a fortune.</span></li>
+    </ol>
+  </section>
+
+  <!-- 5 -->
+  <section class="slide">
+    <div class="kicker">Part I · Spiritual benefits (11–15)</div>
+    <h2><span class="he">תּוֹעֶלֶת בַּדָּת</span>Benefits for one's Avodas Hashem</h2>
+    <ol class="pts" style="--start:10">
+      <li><b>Still trusting Hashem when rich.</b> <span>Money never replaces Hashem as his source of security.</span></li>
+      <li><b>Humility.</b> <span>He sees his assets as a temporary deposit (<span class="he">פִּקָּדוֹן</span>) Hashem entrusted to him.</span></li>
+      <li><b>Giving without condescension.</b> <span>He doesn't make the poor feel indebted to him; he thanks Hashem for making him the messenger.</span></li>
+      <li><b>Calm when money is lost.</b> <span>He does not grieve — the Owner has simply taken back His deposit.</span></li>
+      <li><b>No jealousy or greed.</b> <span>He is happy with his portion and has no wish to harm others for gain.</span></li>
+    </ol>
+  </section>
+
+  <!-- 6 -->
+  <section class="slide">
+    <div class="kicker">Part II · Material benefits (1–4)</div>
+    <h2><span class="he">תּוֹעֶלֶת בָּעוֹלָם</span>Benefits in this world</h2>
+    <ol class="pts" style="--start:0">
+      <li><b>Freedom from worldly anxiety.</b></li>
+      <li><b>Freedom from the frantic chase</b> <span>after physical pleasures and desires.</span></li>
+      <li><b>Lasting calm, safety and security</b> <span>— his heart is at rest.</span></li>
+      <li><b>Rest for body and mind.</b> <span>He need not wear himself out with exhausting journeys to far-off places to chase a living.</span></li>
+    </ol>
+  </section>
+
+  <!-- 7 -->
+  <section class="slide">
+    <div class="kicker">Part II · Material benefits (5–8)</div>
+    <h2><span class="he">תּוֹעֶלֶת בָּעוֹלָם</span>Benefits in this world</h2>
+    <ol class="pts" style="--start:4">
+      <li><b>A sensible livelihood.</b> <span>He picks work that is easy on the body and leaves room for his Torah and mitzvos.</span></li>
+      <li><b>Less business stress.</b> <span>He stays composed when merchandise doesn't sell, debts go unpaid or plans fall through.</span></li>
+      <li><b>Composure in illness and hardship.</b> <span>He knows Hashem understands what he truly needs better than he does.</span></li>
+      <li><b>Joy in every situation.</b> <span>Even when things go against his wishes, he trusts Hashem is doing what is truly good for him.</span></li>
+    </ol>
+    <div class="note">Related image — Dovid HaMelech, Tehillim 131:2: <span class="he">כְּגָמֻל עֲלֵי אִמּוֹ</span> — “like a weaned child resting with his mother.”</div>
+  </section>
+
+  <!-- 8 -->
+  <section class="slide">
+    <div class="kicker">Part III · The alchemist</div>
+    <h2>The man who can make gold</h2>
+    <p class="lead">An <b>alchemist</b> (<span class="he">בַּעַל הַכִּימְיָא</span>) is someone who knows how to turn silver and copper into gold — he can <b>manufacture money whenever he wants</b>.</p>
+    <p class="lead">You would think nobody could be more secure. Yet Rabbeinu Bachya says the <span class="he">בַּעַל בִּטָּחוֹן</span> is better off in <b style="color:var(--gold)">ten</b> ways.</p>
+    <div class="note">Ask the class first: <i>If you could print money whenever you wanted, what would you still worry about?</i></div>
+  </section>
+
+  <!-- 9 -->
+  <section class="slide">
+    <div class="kicker">Part III · Ten advantages (1–5)</div>
+    <h2>Alchemist vs. Baal Bitachon</h2>
+    <table>
+      <tr><th>#</th><th>The alchemist</th><th class="b">The <span class="he">בַּעַל בִּטָּחוֹן</span></th></tr>
+      <tr><td class="n">1 · Materials</td><td class="a">Needs specific raw materials that may not be available.</td><td class="b">Hashem can provide through any means at all.</td></tr>
+      <tr><td class="n">2 · Effort &amp; danger</td><td class="a">Exhausting, complicated work with dangerous fumes.</td><td class="b">Receives his livelihood calmly, trusting in Hashem's goodness.</td></tr>
+      <tr><td class="n">3 · Secrecy</td><td class="a">Must hide his skill — telling anyone could cost his life.</td><td class="b">Can share his trust openly without fear or shame.</td></tr>
+      <tr><td class="n">4 · Reserves</td><td class="a">Must hoard gold and worry about guarding it, or keep making more.</td><td class="b">Needs no stockpile to feel secure about tomorrow.</td></tr>
+      <tr><td class="n">5 · Fear</td><td class="a">Lives in fear of everyone, great and small.</td><td class="b">Protected by Hashem and respected even by powerful people.</td></tr>
+    </table>
+  </section>
+
+  <!-- 10 -->
+  <section class="slide">
+    <div class="kicker">Part III · Ten advantages (6–10)</div>
+    <h2>Alchemist vs. Baal Bitachon</h2>
+    <table>
+      <tr><th>#</th><th>The alchemist</th><th class="b">The <span class="he">בַּעַל בִּטָּחוֹן</span></th></tr>
+      <tr><td class="n">6 · Health</td><td class="a">His gold can't stop illness from ruining his enjoyment of it.</td><td class="b">Protected from illness — except when suffering atones for sin or increases his reward.</td></tr>
+      <tr><td class="n">7 · Food</td><td class="a">In a famine, even unlimited gold may not buy food.</td><td class="b">Hashem sustains him even when normal means fail.</td></tr>
+      <tr><td class="n">8 · Home</td><td class="a">Must keep moving to protect his secret.</td><td class="b">Lives settled and secure in his own place.</td></tr>
+      <tr><td class="n">9 · Olam Haba</td><td class="a">His skill does nothing for him after death.</td><td class="b">His bitachon benefits him in this world and the next.</td></tr>
+      <tr><td class="n">10 · If found out</td><td class="a">Discovery of his secret may cost him his life.</td><td class="b">Discovery of his bitachon brings him honor and esteem.</td></tr>
+    </table>
+  </section>
+
+  <!-- 11 -->
+  <section class="slide">
+    <div class="kicker">The takeaway</div>
+    <h2>What really makes a person secure?</h2>
+    <p class="lead">Even someone who can make unlimited money is still exposed to illness, scarcity, theft, danger, worry and death.</p>
+    <p class="lead">The <span class="he">בַּעַל בִּטָּחוֹן</span> has something worth far more than unlimited money: <b>trust in the One Who controls every part of his life.</b></p>
+    <p class="quote">The alchemist can make gold.<br><em>The baal bitachon can sleep at night.</em></p>
+  </section>
+
+  <!-- 12 -->
+  <section class="slide">
+    <div class="kicker">Discussion</div>
+    <h2>Questions for the class</h2>
+    <ol class="qs">
+      <li>Which benefit on the list would make the biggest difference in <i>your</i> life right now?</li>
+      <li>Why does trusting in money, people or your own talent leave you “in their hands”?</li>
+      <li>How can a wealthy person show he still trusts Hashem and not his bank account?</li>
+      <li>Which of the alchemist's ten problems do people today still have, even with lots of money?</li>
+      <li>Does bitachon mean you don't need to work? (Preview: Rabbeinu Bachya answers this later in the Gate.)</li>
+    </ol>
+  </section>
+
+</main>
+
+<footer>
+  Source: Chovos HaLevavos, Shaar HaBitachon, Introduction. Read the full text in Hebrew and English on
+  <a href="https://www.sefaria.org/Duties_of_the_Heart%2C_Fourth_Treatise_on_Trust%2C_Introduction" target="_blank" rel="noopener">Sefaria</a>.
+  Summary prepared for class; consult the original for exact wording.
+</footer>
+
+<div class="pctl">
+  <span id="count"></span>
+  <span>← → or tap to move · F full screen · Esc exit
+    <button id="prevB">‹ Prev</button><button id="nextB">Next ›</button><button id="fsB">⛶</button><button id="exitB">✕ Exit</button></span>
+</div>
+
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var i=0, body=document.body;
+  function show(n){
+    i=Math.max(0,Math.min(slides.length-1,n));
+    slides.forEach(function(s,k){s.classList.toggle('active',k===i)});
+    document.getElementById('count').textContent=(i+1)+' / '+slides.length;
+    document.getElementById('prog').style.width=((i+1)/slides.length*100)+'%';
+    try{history.replaceState(null,'','#'+(i+1))}catch(e){}
+  }
+  function start(n){body.classList.add('present');show(n||0)}
+  function exit(){
+    body.classList.remove('present');
+    if(document.fullscreenElement&&document.exitFullscreen)document.exitFullscreen();
+    try{history.replaceState(null,'',location.pathname)}catch(e){}
+    slides[i].scrollIntoView();
+  }
+  function fs(){
+    var d=document.documentElement;
+    if(document.fullscreenElement){document.exitFullscreen()}
+    else if(d.requestFullscreen){d.requestFullscreen().catch(function(){})}
+  }
+  document.getElementById('startBtn').onclick=function(){start(0);fs()};
+  document.getElementById('prevB').onclick=function(e){e.stopPropagation();show(i-1)};
+  document.getElementById('nextB').onclick=function(e){e.stopPropagation();show(i+1)};
+  document.getElementById('fsB').onclick=function(e){e.stopPropagation();fs()};
+  document.getElementById('exitB').onclick=function(e){e.stopPropagation();exit()};
+  document.addEventListener('keydown',function(e){
+    if(!body.classList.contains('present')){ if(e.key==='p'||e.key==='P'){start(0)} return; }
+    if(['ArrowRight','ArrowDown','PageDown',' ','Enter'].indexOf(e.key)>-1){e.preventDefault();show(i+1)}
+    else if(['ArrowLeft','ArrowUp','PageUp','Backspace'].indexOf(e.key)>-1){e.preventDefault();show(i-1)}
+    else if(e.key==='Home')show(0);
+    else if(e.key==='End')show(slides.length-1);
+    else if(e.key==='f'||e.key==='F')fs();
+    else if(e.key==='Escape')exit();
+  });
+  // tap: right 2/3 = next, left 1/3 = back; swipe support
+  var sx=null;
+  document.addEventListener('touchstart',function(e){sx=e.touches[0].clientX},{passive:true});
+  document.addEventListener('touchend',function(e){
+    if(!body.classList.contains('present')||sx===null)return;
+    var dx=e.changedTouches[0].clientX-sx; sx=null;
+    if(Math.abs(dx)>50){show(i+(dx<0?1:-1))}
+  },{passive:true});
+  document.addEventListener('click',function(e){
+    if(!body.classList.contains('present')||e.target.closest('.pctl'))return;
+    show(i+(e.clientX<window.innerWidth/3?-1:1));
+  });
+  // open directly in presentation mode with ?present or #N
+  var m=location.hash.match(/^#(\d+)$/);
+  if(/[?&]present/.test(location.search)||m){start(m?parseInt(m[1],10)-1:0)}
+})();
+</script>
+</body>
+</html>
