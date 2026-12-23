@@ -54,7 +54,7 @@ body.script #stage,body.script #say{display:none}body.script #script{display:blo
   <h1><span id="ttl">Seven reasons to trust Hashem</span><span class="he" id="httl">שַׁעַר הַבִּטָּחוֹן</span></h1>
   <div id="body"></div>
   <div id="ctl"><button id="prev">Back</button><button id="next">Next</button><span id="pos"></span><span class="sp"></span>
-  <button id="nb">Script (S)</button><button id="fs" class="d">Full screen (F)</button><a class="lk d" href="#script">Script only</a><a class="lk d" href="intro/">Introduction deck</a></div>
+  <button id="nb">Script (S)</button><button id="fs" class="d">Full screen (F)</button><a class="lk" id="ex" href="1/examples/">In the siddur</a><a class="lk d" href="#script">Script only</a><a class="lk d" href="intro/">Introduction deck</a></div>
 </div>
 <div id="say"></div>
 <div id="script"></div>
@@ -182,6 +182,7 @@ const draw=()=>{const s=S[i-1];
   <div lang="he" class="heb he">${v.x.map((x,n)=>`<sup>${v.n+n}</sup>${mk(x)}`).join(" ")}</div>
   <div class="eng">${mk(v.e)}</div><div class="why">${v.w}</div></div>`).join("")}</div>`;
   $("pos").textContent=`Slide ${i} of 7`}
+ $("ex").href=`/bitachon/${i||1}/examples/`;
  fit();$("say").innerHTML=say(s?s.s:I);
  try{history.replaceState(null,"",i?"#"+i:location.pathname)}catch(e){}};
 function fit(){const c=$("vs"),B=$("body");if(!c||innerWidth<=760)return;let k=1,b=1,n=0;const set=()=>{c.style.setProperty("--k",k);B.style.setProperty("--b",b)};set();
