@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shaar HaBitachon: Seven reasons to trust Hashem</title>
+<meta name="description" content="Class presentation on Shaar HaBitachon chapters 2 and 3: seven reasons to trust Hashem, with proofs, examples, highlighted pesukim and a teacher's script.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@500;700;900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--ink:#10203a;--soft:#4b5a70;--blue:#1247b8;--line:#cfd8e6;--hl:#ffe14d;--u:min(1vw,1.78vh)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#fff;color:var(--ink);font:400 16px/1.4 Inter,system-ui,Arial,sans-serif}
+.he{font-family:"Frank Ruhl Libre","Times New Roman",serif;direction:rtl;unicode-bidi:isolate}
+button,.lk{font:600 14px Inter,Arial,sans-serif;color:var(--blue);background:#fff;border:1px solid var(--line);border-radius:8px;min-height:40px;padding:8px 14px;cursor:pointer;text-decoration:none;display:inline-flex;align-items:center}
+button:focus-visible,.lk:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+#stage{height:100vh;height:100dvh;display:flex;flex-direction:column;padding:calc(var(--u)*2) calc(var(--u)*3) 0}
+h1{margin:0;font-size:calc(var(--u)*3.7);line-height:1.1;font-weight:700;display:flex;justify-content:space-between;align-items:baseline;gap:2vw}
+h1 .he{color:var(--blue);font-weight:700;white-space:nowrap}
+#body{flex:1;min-height:0;overflow:hidden;display:grid;grid-template-columns:minmax(0,.78fr) minmax(0,1.42fr);gap:calc(var(--u)*3);padding:calc(var(--u)*1.6) 0;align-items:stretch}
+#pts{margin:0;padding:0;list-style:none;display:flex;flex-direction:column;justify-content:space-evenly}
+#pts li{font-size:calc(var(--u)*1.62*var(--b,1));line-height:1.34;padding-left:calc(var(--u)*2);position:relative}
+#pts li::before{content:"";position:absolute;left:0;top:.45em;width:.55em;height:.55em;border-radius:50%;background:var(--blue)}
+#pts small{color:var(--soft);font-size:.72em;white-space:nowrap}
+#vs{display:flex;flex-direction:column;gap:calc(var(--u)*1);justify-content:center;--k:1}
+.card{background:#fbf4df;border:1px solid #dcc995;border-radius:calc(var(--u)*.6);padding:calc(var(--u)*.9) calc(var(--u)*1.6);display:flex;flex-direction:column;gap:calc(var(--u)*.5*var(--k))}
+.ref{font-weight:700;font-size:calc(var(--u)*1.35*var(--k));color:#6a4d08}
+.heb{font-size:calc(var(--u)*2.3*var(--k));line-height:1.5;font-weight:500;color:#473d28;text-align:right}
+.heb sup{font:600 .45em Inter,Arial;color:#8a6d25;margin-left:.35em}
+mark{background:var(--hl);color:#000;font-weight:700;padding:.04em .1em;border-radius:.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.eng{font-size:calc(var(--u)*1.35*var(--k));line-height:1.35;color:#473d28;border-top:1px solid #dcc995;padding-top:calc(var(--u)*.5*var(--k))}
+.why{font-size:calc(var(--u)*1.3*var(--k));font-weight:600;color:var(--blue)}
+#ctl{display:flex;align-items:center;gap:8px;padding:8px 0 10px;border-top:1px solid var(--line);font-size:14px;color:var(--soft);flex-wrap:wrap}
+#ctl .sp{flex:1}
+#say{display:none;border-top:3px solid var(--blue);background:#eef3fc;max-height:34vh;overflow:auto;padding:12px 18px;font-size:18px;line-height:1.5}
+body.notes #say{display:block}
+#home{display:grid;grid-column:1/-1;grid-template-columns:repeat(2,minmax(0,1fr));grid-auto-flow:column;grid-template-rows:repeat(4,1fr);gap:0 calc(var(--u)*4);margin:0;padding:0;list-style:none}
+#home button{width:100%;height:100%;border:0;border-bottom:1px solid var(--line);border-radius:0;text-align:left;font-size:calc(var(--u)*2.3);color:var(--ink);gap:1.2vw;padding:0}
+#home b{color:var(--blue);font-size:1.5em;width:1.3em}
+#script{display:none;max-width:720px;margin:0 auto;padding:20px 18px 60px;font-size:20px;line-height:1.6}
+body.script #stage,body.script #say{display:none}body.script #script{display:block}
+#script h2{font-size:26px;line-height:1.2;margin:40px 0 8px;padding-top:20px;border-top:2px solid var(--blue)}
+#script p{margin:12px 0}.cue{display:block;background:#fff3b0;border-radius:6px;padding:8px 12px;font-size:17px;font-weight:600;margin:16px 0}
+@media(max-width:760px){
+#stage{height:auto;min-height:100dvh;--u:8px;padding:16px 16px 70px}h1{font-size:28px;flex-wrap:wrap}
+#body{display:flex;flex-direction:column;gap:20px}#pts li{font-size:17px;margin:8px 0}.heb{font-size:23px}.eng,.why,.ref{font-size:15px}
+#ctl{position:fixed;left:0;right:0;bottom:0;background:#fff;padding:8px 12px;flex-wrap:nowrap;z-index:2}#ctl .d{display:none}
+#say{max-height:none;padding-bottom:80px}#home{display:block}#home button{font-size:18px;min-height:60px;gap:12px}}
+</style>
+</head>
+<body>
+<div id="stage">
+  <h1><span id="ttl">Seven reasons to trust Hashem</span><span class="he" id="httl">שַׁעַר הַבִּטָּחוֹן</span></h1>
+  <div id="body"></div>
+  <div id="ctl"><button id="prev">Back</button><button id="next">Next</button><span id="pos"></span><span class="sp"></span>
+  <button id="nb">Script (S)</button><button id="fs" class="d">Full screen (F)</button><a class="lk" id="ex" href="/bitachon/1/examples/">In the siddur</a><a class="lk d" href="#script">Script only</a><a class="lk d" href="/bitachon/intro/">Introduction deck</a></div>
+</div>
+<div id="say"></div>
+<div id="script"></div>
+<script>
+{
+// [[ ]] marks the highlighted words
+const S=[
+{t:"Hashem loves me",h:"רַחֲמִים",p:[
+["Picture a friend who truly cares about you. You can bring him any problem and not feel like a burden.","Ch. 2"],
+["Hashem has more compassion than any person who ever lived.","Ch. 3"],
+["When someone is kind to you, that kindness began with Hashem. He put the mercy in that person's heart.","Ch. 3"],
+["Example: Nineveh was a city full of sinners, and Hashem still cared about its people, and even its animals.","Ch. 2, Yonah"]],
+v:[{r:"Yonah 4:10-11",n:10,x:["וַיֹּאמֶר ה׳ אַתָּה חַסְתָּ עַל הַקִּיקָיוֹן אֲשֶׁר לֹא עָמַלְתָּ בּוֹ וְלֹא גִדַּלְתּוֹ, שֶׁבִּן לַיְלָה הָיָה וּבִן לַיְלָה אָבָד.","[[וַאֲנִי לֹא אָחוּס עַל נִינְוֵה הָעִיר הַגְּדוֹלָה]] אֲשֶׁר יֶשׁ בָּהּ הַרְבֵּה מִשְׁתֵּים עֶשְׂרֵה רִבּוֹ אָדָם אֲשֶׁר לֹא יָדַע בֵּין יְמִינוֹ לִשְׂמֹאלוֹ, וּבְהֵמָה רַבָּה."],e:"Hashem said: You took pity on the plant, which you did not work for or grow. [[Should I not take pity on Nineveh, the great city]], with more than 120,000 people, and many animals?",w:"If Yonah could care about a plant, Hashem surely cares about what He made."},
+{r:"Devarim 13:18",n:18,x:["וְלֹא יִדְבַּק בְּיָדְךָ מְאוּמָה מִן הַחֵרֶם, לְמַעַן יָשׁוּב ה׳ מֵחֲרוֹן אַפּוֹ, [[וְנָתַן לְךָ רַחֲמִים וְרִחַמְךָ]] וְהִרְבֶּךָ כַּאֲשֶׁר נִשְׁבַּע לַאֲבֹתֶיךָ."],e:"Keep nothing that was banned, so that Hashem turns from His anger, [[and gives you mercy, and has mercy on you]], and makes you many, as He swore to your fathers.",w:"He gives people mercy. Every kind person got it from Him."},
+{r:"Tehillim 103:8",n:8,x:["[[רַחוּם וְחַנּוּן ה׳]] אֶרֶךְ אַפַּיִם וְרַב חָסֶד."],e:"[[Hashem is compassionate and gracious]], slow to anger and full of kindness.",w:"Easy to remember: rachum means compassionate."}],
+s:["The first thing you need before you trust someone is to know that he loves you. Think of one person you can call at two in the morning. Why that person? Because you know he cares, so you don't feel bad asking.",
+"Rabbeinu Bachya says Hashem cares about you more than that person does. And when that person is kind to you, Hashem put the kindness in his heart.",
+"@Point to: Yonah","Yonah was upset because a plant that gave him shade dried up. Hashem tells him: you feel bad for a plant. You didn't plant it and it lived for one day. Should I not feel bad for a whole city? Remember, the people of Nineveh had been sinning. He loved them anyway.",
+"@Point to: Devarim 13:18","Look at the two parts. He gives you mercy, and He has mercy on you. The Chovos HaLevavos learns from here that the mercy people have is a gift from Hashem.",
+"@Point to: Tehillim 103:8","You know these words from davening. Rachum v'chanun.","Ask the class: who was kind to you this week? Can you see that kindness as a message from Hashem?"]},
+{t:"Hashem is always paying attention",h:"הַשְׁגָּחָה",p:[
+["A friend can love you and still forget you, get busy, or be lazy. Love alone is not enough.","Ch. 2"],
+["Hashem watches over everything that happens to people. Nothing is hidden, and one thing never distracts Him from another.","Ch. 3"],
+["A person who is busy helping with one need can forget the next one. Hashem does not.","Pas Lechem"],
+["Example: even one blade of grass moves by His plan. You matter much more than a blade of grass.","Baal Shem Tov"]],
+v:[{r:"Tehillim 121:3-5",n:3,x:["אַל יִתֵּן לַמּוֹט רַגְלֶךָ, אַל יָנוּם שֹׁמְרֶךָ.","[[הִנֵּה לֹא יָנוּם וְלֹא יִישָׁן שׁוֹמֵר יִשְׂרָאֵל.]]","ה׳ שֹׁמְרֶךָ, ה׳ צִלְּךָ עַל יַד יְמִינֶךָ."],e:"He will not let your foot slip; your Guardian does not doze. [[The Guardian of Israel does not doze and does not sleep.]] Hashem is your Guardian, your shade at your right hand.",w:"A human guard falls asleep. This Guardian never does."},
+{r:"Yeshayahu 40:27-28",n:27,x:["[[לָמָּה תֹאמַר יַעֲקֹב]] וּתְדַבֵּר יִשְׂרָאֵל: [[נִסְתְּרָה דַרְכִּי מֵה׳]], וּמֵאֱלֹקַי מִשְׁפָּטִי יַעֲבוֹר.","הֲלוֹא יָדַעְתָּ אִם לֹא שָׁמַעְתָּ, אֱלֹקֵי עוֹלָם ה׳ בּוֹרֵא קְצוֹת הָאָרֶץ, [[לֹא יִיעַף וְלֹא יִיגָע]], אֵין חֵקֶר לִתְבוּנָתוֹ."],e:"[[Why do you say, Yaakov, “My way is hidden from Hashem”]], and my case is passed over by my G-d? Don't you know? Hashem, Creator of the ends of the earth, [[does not tire and does not grow weary]]. His understanding has no limit.",w:"The question: did Hashem forget me? The answer: He never gets tired."}],
+s:["Say you have a friend who loves you, and you ask him for a ride to the airport. He loves you, but he forgot. You missed the flight. So love is not enough. You also need someone who pays attention.",
+"People get overloaded. If I'm helping one student, I might miss another one raising his hand. Hashem runs the whole world and does not miss you.",
+"@Point to: Tehillim 121","Picture a guard outside a building at four in the morning. He's fighting to stay awake. Dovid HaMelech says the Guardian of the Jewish people does not even doze off.",
+"@Point to: Yeshayahu 40","Here the Jewish people say what we sometimes feel: Hashem doesn't see what I'm going through. Read the answer in yellow. He does not tire.",
+"The Baal Shem Tov taught that even a blade of grass moving in the wind is part of Hashem's plan. If He pays attention to the grass, He is paying attention to you."]},
+{t:"Hashem can do anything",h:"חָזָק",p:[
+["A friend can love you and pay attention, and still be too weak to help.","Ch. 2"],
+["Hashem is stronger than anyone strong. What He says happens, and nobody can overrule Him.","Ch. 3"],
+["Rain always waters the ground. In the same way, His word never comes back empty.","Ch. 3, Yeshayahu 55:10-11"],
+["Example: money, honor and strength all come from Him. He can give them to anyone.","Divrei HaYamim"]],
+v:[{r:"Divrei HaYamim I 29:11-12",n:11,x:["[[לְךָ ה׳ הַגְּדֻלָּה וְהַגְּבוּרָה]] וְהַתִּפְאֶרֶת וְהַנֵּצַח וְהַהוֹד, כִּי כֹל בַּשָּׁמַיִם וּבָאָרֶץ, לְךָ ה׳ הַמַּמְלָכָה וְהַמִּתְנַשֵּׂא לְכֹל לְרֹאשׁ.","וְהָעֹשֶׁר וְהַכָּבוֹד מִלְּפָנֶיךָ, וְאַתָּה מוֹשֵׁל בַּכֹּל, וּבְיָדְךָ כֹּחַ וּגְבוּרָה, וּבְיָדְךָ לְגַדֵּל וּלְחַזֵּק לַכֹּל."],e:"[[Yours, Hashem, are the greatness and the might]], the glory, the victory and the beauty, for all in heaven and earth is Yours. Wealth and honor come from You, and You rule over everything. It is in Your hand to make anyone great and strong.",w:"We say this every morning in Vayevarech Dovid."},
+{r:"Tehillim 135:5-6",n:5,x:["כִּי אֲנִי יָדַעְתִּי כִּי גָדוֹל ה׳, וַאֲדוֹנֵינוּ מִכָּל אֱלֹהִים.","[[כֹּל אֲשֶׁר חָפֵץ ה׳ עָשָׂה]] בַּשָּׁמַיִם וּבָאָרֶץ, בַּיַּמִּים וְכָל תְּהֹמוֹת."],e:"For I know that Hashem is great, above all other powers. [[Whatever Hashem wants, He does]], in heaven and on earth, in the seas and all the depths.",w:"Nothing can stop what He wants."},
+{r:"Tzefaniah 3:17",n:17,x:["ה׳ אֱלֹקַיִךְ בְּקִרְבֵּךְ [[גִּבּוֹר יוֹשִׁיעַ]], יָשִׂישׂ עָלַיִךְ בְּשִׂמְחָה, יַחֲרִישׁ בְּאַהֲבָתוֹ, יָגִיל עָלַיִךְ בְּרִנָּה."],e:"Hashem your G-d is among you, [[a mighty One who saves]]. He will rejoice over you with happiness and be silent in His love.",w:"He is strong, and He uses that strength to save."}],
+s:["Now imagine your friend loves you and is paying full attention. But you are stuck under a car and he can't lift it. He's crying for you, and he still can't help.",
+"So the third thing you need is strength. Nobody can stop Hashem from helping you.",
+"@Point to: Divrei HaYamim","This is Dovid HaMelech near the end of his life, when he collected the gold and silver for the Beis HaMikdash. He had power and money, and he said: it's all Yours, Hashem. You say these words every morning.",
+"@Point to: Tehillim 135","Seven words: kol asher chafetz Hashem asah bashamayim uva'aretz. Whatever Hashem wants, He does, in heaven and on earth.",
+"@Point to: Tzefaniah 3:17","Gibor yoshia. A strong one can use his strength for anything. Hashem's strength saves.","Ask the class: what is a problem that looks too big to fix? Is it too big for Hashem?"]},
+{t:"Hashem knows what is best for me",h:"יוֹדֵעַ",p:[
+["Example: a king wants to make his close friend a general. It looks like a favor, but now the enemy is more likely to capture him.","Ch. 2 commentary"],
+["To trust someone, you need to know he understands where each decision will lead.","Pas Lechem"],
+["Whoever makes something knows best what helps it, what harms it and how to fix it.","Ch. 3"],
+["A craftsman only shapes material that is already there. Hashem made all of you, body and soul, so He knows your good even better.","Ch. 3"]],
+v:[{r:"Iyov 9:4",n:4,x:["[[חֲכַם לֵבָב]] וְאַמִּיץ כֹּחַ, מִי הִקְשָׁה אֵלָיו וַיִּשְׁלָם."],e:"[[Wise in heart]] and mighty in strength. Who ever stood against Him and came out whole?",w:"“Wise in heart”: He knows what is good for each person (Nedar Bakodesh)."},
+{r:"Yeshayahu 48:17",n:17,x:["כֹּה אָמַר ה׳ גֹּאַלְךָ קְדוֹשׁ יִשְׂרָאֵל: [[אֲנִי ה׳ אֱלֹקֶיךָ מְלַמֶּדְךָ לְהוֹעִיל]], מַדְרִיכְךָ בְּדֶרֶךְ תֵּלֵךְ."],e:"So says Hashem, your Redeemer, the Holy One of Israel: [[I am Hashem your G-d, Who teaches you for your benefit]], Who guides you on the way you should go.",w:"He points you to what actually helps you."},
+{r:"Mishlei 3:11-12",n:11,x:["מוּסַר ה׳ בְּנִי אַל תִּמְאָס, וְאַל תָּקֹץ בְּתוֹכַחְתּוֹ.","[[כִּי אֶת אֲשֶׁר יֶאֱהַב ה׳ יוֹכִיחַ, וּכְאָב אֶת בֵּן יִרְצֶה.]]"],e:"My son, do not reject Hashem's discipline or despise His correction. [[For Hashem corrects the one He loves, like a father with a son he is pleased with.]]",w:"Some things feel bad and are still good for you."}],
+s:["Your friend loves you, pays attention and is strong. But what if he gives you the wrong thing? A little kid loves his fish, so he takes it out of the water to hug it.",
+"Here is the example from the commentary. A king wants to reward his best friend, so he thinks of making him a general. Sounds great. But a general is exactly the person the enemy wants to capture. The favor could ruin him.",
+"Now think about a phone. Who knows best how to fix it? The company that made it. Hashem made you, every organ, and the way your body and soul fit together. So He knows what's good for you.",
+"@Point to: Iyov 9:4","Two parts: wise in heart, and mighty in strength. The second part belongs to the last slide. The commentary says the first part teaches that He knows what's best for each person.",
+"@Point to: Yeshayahu 48:17","Lehoil means to benefit. He is teaching you for your own good.",
+"@Point to: Mishlei 3","A father stops his kid from running into the street. The kid is crying, and the father is doing it because he loves him.","Ask the class: did you ever not get something you wanted, and later you were glad?"]},
+{t:"Hashem has a track record with me",h:"מִבֶּטֶן",p:[
+["You trust the person who has taken care of you your whole life: before birth, as a baby, a child, a teenager, an adult, and into old age.","Ch. 2"],
+["Only Hashem fits that. He was caring for you before anyone else knew you existed.","Ch. 2"],
+["He has been good to you until now, so He has earned your trust for what comes next.","Ch. 2 commentary"],
+["Example: the ship and the treasure. Every event is set for the right time and place, even the ones that look like accidents.","Tov HaLevanon, Ch. 3"]],
+v:[{r:"Iyov 10:8-12",n:8,x:["יָדֶיךָ עִצְּבוּנִי וַיַּעֲשׂוּנִי, יַחַד סָבִיב וַתְּבַלְּעֵנִי.","זְכָר נָא כִּי כַחֹמֶר עֲשִׂיתָנִי, וְאֶל עָפָר תְּשִׁיבֵנִי.","[[הֲלֹא כֶחָלָב תַּתִּיכֵנִי, וְכַגְּבִנָּה תַּקְפִּיאֵנִי.]]","עוֹר וּבָשָׂר תַּלְבִּישֵׁנִי, וּבַעֲצָמוֹת וְגִידִים תְּשֹׂכְכֵנִי.","חַיִּים וָחֶסֶד עָשִׂיתָ עִמָּדִי, וּפְקֻדָּתְךָ שָׁמְרָה רוּחִי."],e:"Your hands shaped me and made me... [[You poured me out like milk and thickened me like cheese.]] You dressed me in skin and flesh and wove me with bones and sinews. You gave me life and kindness, and Your care guarded my spirit.",w:"Iyov describes a baby forming. Hashem was already there."},
+{r:"Tehillim 71:5-6",n:5,x:["כִּי אַתָּה תִקְוָתִי, ה׳ אֱלֹקִים מִבְטַחִי מִנְּעוּרָי.","[[עָלֶיךָ נִסְמַכְתִּי מִבֶּטֶן, מִמְּעֵי אִמִּי אַתָּה גוֹזִי]], בְּךָ תְהִלָּתִי תָמִיד."],e:"For You are my hope, Hashem, my trust since I was young. [[I have relied on You since the womb; You brought me out from my mother]]. I praise You always.",w:"Dovid looks at his past and trusts for the future."},
+{r:"Devarim 32:6",n:6,x:["הַלַה׳ תִּגְמְלוּ זֹאת, עַם נָבָל וְלֹא חָכָם, [[הֲלוֹא הוּא אָבִיךָ קָּנֶךָ, הוּא עָשְׂךָ וַיְכֹנְנֶךָ.]]"],e:"Is this how you repay Hashem, foolish and unwise people? [[Is He not your Father, Who acquired you? He made you and established you.]]",w:"Moshe's argument: look at Who has been raising you."}],
+s:["Before you lend someone money, you check his history. Did he pay people back? That's a track record. Rabbeinu Bachya says: check Hashem's track record with you.",
+"Who fed you before you were born? Your mother didn't decide how to build your eyes or your heart. Hashem did that. And He has been doing it every day since.",
+"@Point to: Iyov 10","Iyov describes how a person is formed. First it's liquid, like milk. Then it starts to become solid, like cheese. Then skin, bones and sinews. Hashem did each step.",
+"@Point to: Tehillim 71","Dovid says: I've been leaning on You since the womb.",
+"@Point to: Devarim 32:6","In Haazinu, Moshe asks the Jewish people how they can forget. He's your Father.",
+"Now tell the story of the ship. A captain is falsely accused, so his ship leaves late. In that time pirates come to the area, so the crew changes the route. The ship hits rocks and sinks, and one chest of treasure floats to shore. At the same time, somewhere else, a good man is falsely accused and runs away. He gets to that exact beach and finds the chest, and he has enough to live on for the rest of his life.",
+"Ask the class: how many things had to happen for him to find that chest? The commentary counts seven."]},
+{t:"Only Hashem can help me or harm me",h:"בְּיָדוֹ לְבַדּוֹ",p:[
+["Example: a prisoner is completely in his master's hands. Nobody else can help or hurt him, so he looks only to the master.","Ch. 2"],
+["A servant with many masters splits his trust between them. If only one can help him, he trusts that one fully.","Ch. 3"],
+["Example: a king visits with his officers. Everyone picks an officer to follow. The smart one picks the king, since officers get replaced.","Midrash, Eichah 3:24"],
+["An ax does not chop by itself. People and events are the ax, and Hashem is holding it.","Ch. 3 commentary"],
+["Example: one grain of wheat can grow into about 10,000. A tiny seed has no power to do that alone.","Ch. 3"]],
+v:[{r:"Eichah 3:37-38",n:37,x:["[[מִי זֶה אָמַר וַתֶּהִי, ה׳ לֹא צִוָּה.]]","מִפִּי עֶלְיוֹן לֹא תֵצֵא הָרָעוֹת וְהַטּוֹב."],e:"[[Who ever said something and it happened, if Hashem did not command it?]] Do not the bad and the good come from the mouth of the Most High?",w:"Nobody can make anything happen without His permission."},
+{r:"Yeshayahu 40:6-8",n:6,x:["קוֹל אֹמֵר קְרָא, וְאָמַר מָה אֶקְרָא, כָּל הַבָּשָׂר חָצִיר וְכָל חַסְדּוֹ כְּצִיץ הַשָּׂדֶה.","יָבֵשׁ חָצִיר נָבֵל צִיץ, כִּי רוּחַ ה׳ נָשְׁבָה בּוֹ, [[אָכֵן חָצִיר הָעָם.]]","[[יָבֵשׁ חָצִיר נָבֵל צִיץ, וּדְבַר אֱלֹקֵינוּ יָקוּם לְעוֹלָם.]]"],e:"All flesh is grass, and its kindness is like a flower of the field. Grass dries up and flowers wilt when Hashem's wind blows on them. [[Truly, the people are grass. Grass dries up, flowers wilt, and the word of our G-d stands forever.]]",w:"People are like grass. Lean on the One Who lasts."},
+{r:"Tehillim 146:3-5",n:3,x:["[[אַל תִּבְטְחוּ בִנְדִיבִים, בְּבֶן אָדָם שֶׁאֵין לוֹ תְשׁוּעָה.]]","תֵּצֵא רוּחוֹ יָשֻׁב לְאַדְמָתוֹ, בַּיּוֹם הַהוּא אָבְדוּ עֶשְׁתֹּנֹתָיו.","אַשְׁרֵי שֶׁקֵּל יַעֲקֹב בְּעֶזְרוֹ, שִׂבְרוֹ עַל ה׳ אֱלֹקָיו."],e:"[[Do not put your trust in princes, in a human being who has no power to save.]] His breath leaves, he returns to the ground, and that day his plans are gone. Happy is the one whose help is the G-d of Yaakov.",w:"Even a prince cannot save you on his own."}],
+s:["If five people could each help you, you'd spread your trust around. But if only one person in the world could help you, all your attention would go to him.",
+"Here's the Midrash. A king comes to town with a duke, a minister and a governor. One person says, the duke is my guy. Another says, the minister is my guy. One smart person says, I'm taking the king, because all of you can be replaced and he can't.",
+"And the ax. When a tree comes down, nobody says thank you to the ax. The ax is in someone's hand. A boss, a teacher, a doctor: each one is a messenger. We still thank people, and we still treat them well. But we know Who sent them.",
+"@Point to: Eichah 3","Nobody's word makes something happen unless Hashem wants it.",
+"@Point to: Yeshayahu 40","Grass looks strong in the spring, and by summer it's dry. People are the same. The word of Hashem stays.",
+"@Point to: Tehillim 146","You say this every morning in davening. Don't put your trust in princes. Verse 4 tells you why: one day the prince dies, and his plans go with him.",
+"Last example: one kernel of wheat can give about 300 stalks with about 30 kernels each. That's around ten thousand from one. Does a little seed have that kind of power? No. Hashem does it through the seed.",
+"Ask the class: who are you scared of? Who are you trying to impress? What changes if that person is only the ax?"]},
+{t:"Hashem is kind even when I don't deserve it",h:"חֶסֶד",p:[
+["He is extremely generous, to people who deserve it and people who don't, and He never stops.","Ch. 2"],
+["Example: in the womb you had done no mitzvos yet, and Hashem gave you everything you needed.","Ch. 3, Nedar Bakodesh"],
+["He gets nothing back. He does not need us, so it is pure giving.","Ch. 3"],
+["A person can believe in Hashem and still worry: “My sins will ruin it for me.” This quality answers him.","Rabbeinu Bechaya"],
+["Example: every living thing eats, every day.","Ch. 2, Tehillim"]],
+v:[{r:"Tehillim 145:8-9",n:8,x:["חַנּוּן וְרַחוּם ה׳, אֶרֶךְ אַפַּיִם וּגְדָל חָסֶד.","[[טוֹב ה׳ לַכֹּל, וְרַחֲמָיו עַל כָּל מַעֲשָׂיו.]]"],e:"Hashem is gracious and compassionate, slow to anger and great in kindness. [[Hashem is good to all, and His mercy is on everything He made.]]",w:"“To all.” It does not say only to the good people."},
+{r:"Tehillim 145:15-16",n:15,x:["עֵינֵי כֹל אֵלֶיךָ יְשַׂבֵּרוּ, וְאַתָּה נוֹתֵן לָהֶם אֶת אָכְלָם בְּעִתּוֹ.","[[פּוֹתֵחַ אֶת יָדֶךָ, וּמַשְׂבִּיעַ לְכָל חַי רָצוֹן.]]"],e:"All eyes look to You, and You give them their food at the right time. [[You open Your hand and satisfy every living thing.]]",w:"The main line of Ashrei: every living thing."},
+{r:"Tehillim 136:23-26",n:23,x:["שֶׁבְּשִׁפְלֵנוּ זָכַר לָנוּ, כִּי לְעוֹלָם חַסְדּוֹ.","וַיִּפְרְקֵנוּ מִצָּרֵינוּ, כִּי לְעוֹלָם חַסְדּוֹ.","[[נֹתֵן לֶחֶם לְכָל בָּשָׂר, כִּי לְעוֹלָם חַסְדּוֹ.]]","הוֹדוּ לְקֵל הַשָּׁמָיִם, כִּי לְעוֹלָם חַסְדּוֹ."],e:"He remembered us when we were low, for His kindness is forever. He freed us from our enemies... [[He gives bread to all flesh, for His kindness is forever.]] Thank the G-d of heaven, for His kindness is forever.",w:"His kindness does not run out."},
+{r:"Tehillim 40:6",n:6,x:["[[רַבּוֹת עָשִׂיתָ אַתָּה ה׳ אֱלֹקַי]], נִפְלְאֹתֶיךָ וּמַחְשְׁבֹתֶיךָ אֵלֵינוּ, אֵין עֲרֹךְ אֵלֶיךָ, אַגִּידָה וַאֲדַבֵּרָה, עָצְמוּ מִסַּפֵּר."],e:"[[You have done so much, Hashem my G-d]]: Your wonders and Your thoughts are for us. Nothing compares to You. I would tell of them, but they are too many to count.",w:"Chapter 3 uses this verse for His kindness from the womb."}],
+s:["Here's the question someone is probably thinking. Okay, Hashem can help. But I messed up. Why would He help me?",
+"The seventh quality answers that. He gives to people who deserve it and to people who don't.",
+"The proof is you, before you were born. How many mitzvos did you do in the womb? Zero. How much did Hashem give you? Everything. A safe place, food, a heart, a brain.",
+"@Point to: Tehillim 145:9","Tov Hashem lakol. One word to notice: lakol, to everyone.",
+"@Point to: Tehillim 145:16","This is the line in Ashrei where we need to concentrate the most. Every living thing gets fed. A bird didn't earn its breakfast.",
+"@Point to: Tehillim 136","This is from Hallel HaGadol. Ki l'olam chasdo, His kindness is forever. It doesn't run out because of your mistakes.",
+"@Point to: Tehillim 40:6","You did so much for us that I can't count it.",
+"To finish, go back to the seven. He loves you. He's paying attention. He can do anything. He knows what's best for you. He has a track record. He's the only one in control. And He's kind even when you didn't earn it. Find me one person who has all seven. There isn't one. That is why we trust Hashem.",
+"Ask the class: which of the seven is hardest for you to believe, and which helps you the most?"]}];
+const I=["Good morning. Today we're learning chapters 2 and 3 of Shaar HaBitachon, the Gate of Trust, from the Chovos HaLevavos by Rabbeinu Bachya ibn Pakuda.",
+"Start with a question: what does a person need to have before you would trust him with something really important? Take a few answers from the class.",
+"Rabbeinu Bachya lists seven things. Chapter 2 lists them and brings pesukim. Chapter 3 goes through them again and explains them with logic. No person has all seven. Hashem does.",
+"One note from the commentary: the pesukim in chapter 2 are there mainly to help us remember the seven qualities, so when you say these words in davening, you'll think of them."];
+const $=i=>document.getElementById(i),mk=s=>s.replace(/\[\[/g,"<mark>").replace(/\]\]/g,"</mark>");
+const say=a=>a.map(x=>x[0]=="@"?`<span class="cue">${x.slice(1)}</span>`:`<p>${x}</p>`).join("");
+let i=0,k=0;
+const draw=()=>{const s=S[i-1];
+ $("ttl").textContent=s?`${i}. ${s.t}`:"Seven reasons to trust Hashem";$("httl").textContent=s?s.h:"שַׁעַר הַבִּטָּחוֹן";
+ if(!s){$("body").innerHTML=`<ol id="home">${S.map((x,n)=>`<li><button data-g="${n+1}"><b>${n+1}</b>${x.t}</button></li>`).join("")}</ol>`;
+  $("pos").textContent="Chapters 2 and 3"}
+ else{
+  $("body").innerHTML=`<ul id="pts">${s.p.map(p=>`<li>${p[0]} <small>(${p[1]})</small></li>`).join("")}</ul>
+  <div id="vs">${s.v.map(v=>`<div class="card"><div class="ref">${v.r}</div>
+  <div lang="he" class="heb he">${v.x.map((x,n)=>`<sup>${v.n+n}</sup>${mk(x)}`).join(" ")}</div>
+  <div class="eng">${mk(v.e)}</div><div class="why">${v.w}</div></div>`).join("")}</div>`;
+  $("pos").textContent=`Slide ${i} of 7`}
+ $("ex").href=`/bitachon/${i||1}/examples/`;
+ fit();$("say").innerHTML=say(s?s.s:I);
+ try{history.replaceState(null,"",i?"#"+i:location.pathname)}catch(e){}};
+function fit(){const c=$("vs"),B=$("body");if(!c||innerWidth<=760)return;let k=1,b=1,n=0;const set=()=>{c.style.setProperty("--k",k);B.style.setProperty("--b",b)};set();
+const over=()=>c.scrollHeight>B.clientHeight+1||$("pts").scrollHeight>B.clientHeight+1;while(n++<40&&over()){if(c.scrollHeight>B.clientHeight+1)k*=.96;if($("pts").scrollHeight>B.clientHeight+1)b*=.97;set()}}
+addEventListener("resize",fit);document.fonts?.ready.then(fit);
+const next=()=>{if(i<7){i++;draw()}};
+const prev=()=>{if(i){i--;draw()}};
+const notes=()=>document.body.classList.toggle("notes");
+const full=()=>{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen?.().catch(()=>{})};
+const route=()=>{const h=location.hash.slice(1),on=h=="script";document.body.classList.toggle("script",on);if(!on){i=/^[1-7]$/.test(h)?+h:0;k=0;draw()}};
+$("next").onclick=next;$("prev").onclick=prev;$("nb").onclick=notes;$("fs").onclick=full;
+$("body").onclick=e=>{const b=e.target.closest("[data-g]");if(b){i=+b.dataset.g;k=0;draw()}};
+addEventListener("keydown",e=>{if(document.body.classList.contains("script")||e.ctrlKey||e.metaKey||e.altKey)return;const q=e.key;
+ if(["ArrowRight","ArrowDown","PageDown"," "].includes(q)){e.preventDefault();next()}
+ else if(["ArrowLeft","ArrowUp","PageUp"].includes(q)){e.preventDefault();prev()}
+ else if(q=="Home"){i=k=0;draw()}else if(/^[1-7]$/.test(q)){i=+q;k=0;draw()}
+ else if(/^s$/i.test(q))notes();else if(/^f$/i.test(q))full()});
+$("script").innerHTML=`<a class="lk" href="#">Back to slides</a><h2>Opening</h2>${say(I)}`+S.map((s,n)=>`<h2>${n+1}. ${s.t}</h2>${say(s.s)}`).join("")+`<p><small>Source: Chovos HaLevavos, Shaar HaBitachon, chapters 2 and 3, with the commentary on <a href="https://www.chabad.org/library/article_cdo/aid/5478271/jewish/Chapter-Two-Part-1-The-Seven-Qualities-of-Trustworthiness.htm">Chabad.org</a>. Everyday examples in the script were added for class.</small></p>`;
+addEventListener("hashchange",route);route();
+}
+</script>
+</body>
+</html>

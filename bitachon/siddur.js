@@ -70,13 +70,13 @@ const D={
 {w:"Amidah, 6th bracha",b:"סְלַח לָנוּ",at:"The whole bracha is short",x:"סְלַח לָנוּ אָבִינוּ כִּי חָטָאנוּ, מְחוֹל לָנוּ מַלְכֵּנוּ כִּי פָשָׁעְנוּ, [[כִּי קֵל טוֹב וְסַלָּח אָתָּה.]] בָּרוּךְ אַתָּה ה׳, [[חַנּוּן, הַמַּרְבֶּה לִסְלוֹחַ.]]",e:"Forgive us, our Father, for we have sinned; pardon us, our King, for we have rebelled, [[for You are a good and forgiving G-d]]. Blessed are You, Hashem, [[gracious One, who forgives again and again]].",y:"We admit we don't deserve it, and we ask because of who He is."},
 {w:"Tachanun",b:"לְדָוִד אֵלֶיךָ ה׳",at:"7th and 8th pesukim of the psalm",r:"Tehillim 25:7-8",v:["Ps",25,7,8],x:"חַטֹּאות נְעוּרַי וּפְשָׁעַי אַל תִּזְכֹּר, [[כְּחַסְדְּךָ זְכָר לִי אַתָּה, לְמַעַן טוּבְךָ ה׳.]] טוֹב וְיָשָׁר ה׳, עַל כֵּן יוֹרֶה חַטָּאִים בַּדָּרֶךְ.",e:"Do not remember the sins of my youth and my rebellions. [[Remember me by Your kindness, because of Your goodness, Hashem.]] Hashem is good and upright, so He shows sinners the way.",y:"“Because of Your goodness.” The reason is Him, and He helps even sinners."}]}
 };
-if(typeof document!=="undefined"){
+if(typeof document!=="undefined"&&document.documentElement.dataset.n){
 const N=+document.documentElement.dataset.n,S=D[N],PER=4,P=Math.ceil(S.c.length/PER);
 const $=i=>document.getElementById(i),mk=s=>s.replace(/\[\[/g,"<mark>").replace(/\]\]/g,"</mark>");
 const he=s=>mk(s).replace(/אֱלֹה/g,"אֱלֹק");
 document.title=`${N}. ${S.t}: in the siddur`;
 document.body.innerHTML=`<div id="stage"><h1><span>${N}. ${S.t} <small>In the siddur</small></span><span class="he">${S.h}</span></h1><div id="grid"></div>
-<div id="ctl"><button id="prev">Back</button><button id="next">Next</button><span id="pos"></span><span class="sp"></span><nav aria-label="Examples by number">${[1,2,3,4,5,6,7].map(n=>`<a class="lk n" href="/bitachon/${n}/examples/"${n==N?' aria-current="page"':""}>${n}</a>`).join("")}</nav><a class="lk d" href="/bitachon/#${N}">Main slide</a><button id="fs" class="d">Full screen (F)</button></div></div>
+<div id="ctl"><button id="prev">Back</button><button id="next">Next</button><span id="pos"></span><span class="sp"></span><nav aria-label="Examples by number">${[1,2,3,4,5,6,7].map(n=>`<a class="lk n" href="/bitachon/${n}/examples/"${n==N?' aria-current="page"':""}>${n}</a>`).join("")}</nav><a class="lk d" href="/bitachon/full/#${N}">Main slide</a><button id="fs" class="d">Full screen (F)</button></div></div>
 <dialog id="big"></dialog>`;
 let i=0;
 const card=(c,n)=>`<button class="card" data-c="${n}"><span class="ref"><span>${c.w}</span><span class="he" lang="he">${he(c.b)}</span></span><span class="at">${c.at}${c.r?` · ${c.r}`:""}</span><span class="heb he" lang="he">${he(c.x)}</span><span class="eng">${mk(c.e)}</span><span class="why">${c.y}</span></button>`;
@@ -100,4 +100,4 @@ addEventListener("keydown",e=>{if(B.open||e.ctrlKey||e.metaKey||e.altKey)return;
  else if(/^[1-7]$/.test(q))go(q);else if(/^f$/i.test(q))full()});
 addEventListener("resize",()=>{fit($("grid"),1.9);if(B.open)fit(B,3)});document.fonts?.ready.then(()=>fit($("grid"),1.9));
 i=Math.min(P,Math.max(1,+location.hash.slice(1)||1))-1;draw();
-}else module.exports=D;
+}else if(typeof module!=="undefined")module.exports=D;
